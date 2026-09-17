@@ -1,5 +1,5 @@
 {
-  "Q1": "The hazard profile for 2-Hydroxyethylammonium hydrogen sulphite is predominantly data deficient (Tier 4) for most categories, including carcinogenicity, reproductive toxicity, endocrine disruption, environmental, inhalation, oral, and systemic hazards. However, an 'Expanded Perspective' (Tier 2) suggests potential for dermal and eye hazards.",
-  "Q2": "2-Hydroxyethylammonium hydrogen sulphite does not appear on any official lists of concern or low hazard. Given its predominantly data-deficient hazard profile, this absence likely reflects a lack of comprehensive study rather than confirmed safety.",
-  "Q3": "2-Hydroxyethylammonium hydrogen sulphite is poorly characterized from a hazard perspective, with a low number of scientific literature references (38) and no recorded toxicity values. It has not undergone rigorous evaluation by EPA IRIS or PPRTV, and its hazard profile is largely data-deficient (Tier 4)."
+  "Q1": "This chemical is officially recognized to present dermal and eye hazards (Tier 1). However, its potential for carcinogenicity, mutagenicity, reproductive toxicity, environmental effects, endocrine disruption, inhalation, oral, and organ/systemic hazards are all data deficient (Tier 4).",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given that most of its hazard classes are data deficient, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
+  "Q3": "This chemical is poorly characterized, with a very limited number of scientific references (38) and no records in the EPA's comprehensive ToxValDB. Its hazard profile is largely incomplete, as evidenced by the numerous data deficient classifications across most hazard categories."
 }

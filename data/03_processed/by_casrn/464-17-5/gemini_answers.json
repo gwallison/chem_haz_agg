@@ -1,5 +1,5 @@
 {
-  "Q1": "No tier profile information is available for this chemical. Therefore, a hazard assessment based on the four-tiered system cannot be provided at this time.",
-  "Q2": "This chemical does not appear on any lists of concern or lists of low hazard. Given the lack of specific hazard tier information, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
-  "Q3": "This chemical is structurally well-defined with a specific molecular formula and is categorized as a \"Small Molecule.\" It has a moderate number of scientific literature references (746). However, specific hazard characterization is notably sparse, with no records in the EPA ToxValDB and no comprehensive evaluations by the rigorous IRIS or PPRTV programs."
+  "Q1": "No specific hazard tier profile information is available for this chemical across any hazard class, indicating a complete lack of data for hazard assessment.",
+  "Q2": "This chemical does not appear on any lists of concern or lists of low hazard. The absence from such lists, combined with a complete lack of hazard tier data and toxicological records, suggests that this chemical has not been extensively studied rather than confirming its safety.",
+  "Q3": "This chemical, identified as a small molecule with a defined molecular formula (C10H16), has a moderate amount of scientific literature with 746 references. However, its hazard profile is poorly characterized, lacking evaluation by rigorous programs like EPA's IRIS or PPRTV, and showing no records in the EPA ToxValDB. This significant absence of hazard data suggests that its risks are largely unknown."
 }

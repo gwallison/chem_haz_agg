@@ -1,5 +1,5 @@
 {
-  "Q1": "4-Methyldocosane is primarily data deficient across most hazard classes, including carcinogenicity, mutagenicity, reproductive, environmental, inhalation, oral, dermal, eye, and organ/systemic hazards. However, it shows a demonstrated low to moderate hazard profile for endocrine disruption.",
-  "Q2": "This chemical does not appear on any official lists of concern or low hazard. The absence from these lists, combined with a high degree of data deficiency in its hazard profile, suggests that its risks are largely unknown rather than confirmed safe.",
-  "Q3": "4-Methyldocosane is poorly characterized, with only 73 literature references and no toxicity records in the EPA ToxValDB. It has not undergone rigorous assessment by programs like IRIS or PPRTV, and most of its hazard classes are classified as data deficient."
+  "Q1": "This chemical is largely data deficient across most hazard classes, including Carcinogenicity, Mutagenicity, Reproductive hazards (CMR), Environmental (ENV), Inhalation (IHL), Oral (ORL), Dermal and Eye (SKN), and Organ and systemic (OGN) hazards. However, it shows demonstrated low or moderate hazard for Endocrine Disruption (EDC).",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given that most hazard categories are data deficient, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
+  "Q3": "While its molecular structure is well-defined, this chemical is poorly characterized from a hazard perspective. With only 73 literature references and no toxicity value records, toxicological data are sparse, aligning with most hazard classes being data deficient."
 }

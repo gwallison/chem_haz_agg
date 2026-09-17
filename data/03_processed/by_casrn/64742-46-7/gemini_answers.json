@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits known (Tier 1, GHS-based) carcinogenicity, mutagenicity, reproductive, oral, and inhalation hazards. Dermal, eye, and environmental hazards are also identified based on a broader scientific perspective (Tier 2). However, data is deficient for endocrine disruption and organ/systemic hazards (Tier 4).",
-  "Q2": "This chemical is listed on the EPA's \"Substitute It Now\" (SIN) list, identifying it as a hazardous chemical that poses a threat to human health and the environment and should be substituted. It does not appear on any lists of low hazard.",
-  "Q3": "This chemical is poorly characterized, with zero literature references in SciFinder and an 'Unspecified' molecular formula, indicating an undefined structure. Despite having 9 toxicity records, it lacks comprehensive evaluation by rigorous programs like EPA IRIS or PPRTV, and several hazard classes remain data deficient."
+  "Q1": "This chemical has known carcinogenicity, mutagenicity, and reproductive hazards (Tier 1). It also shows potential environmental, inhalation, oral, dermal, and organ/systemic hazards (Tier 2). Data for endocrine disruption are deficient (Tier 4).",
+  "Q2": "This chemical is included on the EPA's \"Substitute It Now\" (SIN) list, identifying it as a hazardous chemical that should be removed from use due to threats to human health and the environment.",
+  "Q3": "This chemical is poorly characterized, with an \"Unspecified\" molecular formula and classification as a \"Manual Registration\" and \"Registered Concept,\" indicating an ill-defined substance. There are no scientific literature references, and it lacks comprehensive evaluation by EPA's IRIS or PPRTV programs, though it has 9 records in the ToxValDB."
 }

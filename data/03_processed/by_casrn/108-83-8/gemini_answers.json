@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits known hazards (Tier 1) for inhalation, oral, and organ/systemic toxicity. Expanded perspectives (Tier 2) indicate potential carcinogenicity, mutagenicity, reproductive, environmental, dermal, and eye hazards. However, there is a data deficiency (Tier 4) for endocrine disruption hazards.",
-  "Q2": "Diisobutyl ketone appears on a list of substances added to food by the FDA/EPA, suggesting it is generally considered of low concern under specific, regulated conditions.",
-  "Q3": "This chemical is relatively well-characterized, with over 2,700 literature references and a defined molecular structure. While it has not undergone comprehensive IRIS or PPRTV evaluations, it has a moderate number of toxicology records, although a data gap exists for endocrine disruption."
+  "Q1": "Diisobutyl ketone has known, GHS-recognized hazards (Tier 1) for inhalation, oral, dermal/eye, and organ/systemic effects. An expanded perspective (Tier 2) also indicates potential carcinogenicity, mutagenicity, reproductive, and environmental hazards. Data regarding endocrine disruption are currently insufficient (Tier 4).",
+  "Q2": "Diisobutyl ketone is listed by the EPA/FDA as a \"Substance Added to Food,\" indicating it is generally considered of low concern for specific applications or at low concentrations. No lists of concern have been identified for this chemical.",
+  "Q3": "This chemical is well-characterized with over 2,700 scientific literature references and a clearly defined molecular structure. Although it lacks formal IRIS or PPRTV evaluations, it has a moderate number of aggregated toxicity records, with only endocrine disruption data currently noted as deficient."
 }

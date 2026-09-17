@@ -1,5 +1,5 @@
 {
-  "Q1": "Benzal chloride has known (Tier 1) hazards across several categories including carcinogenicity, mutagenicity, reproductive, environmental, inhalation, oral, and dermal/eye effects. Endocrine disruption hazards are demonstrated as low to moderate (Tier 3), while organ and systemic hazards remain data deficient (Tier 4).",
-  "Q2": "Benzal chloride does not appear on any of the provided lists of concern or low hazard.",
-  "Q3": "This chemical is structurally well-defined and has been moderately studied in scientific literature, with 1,465 references found. While there are some toxicity data records, it has not undergone the comprehensive evaluation of EPA programs like IRIS or PPRTV, and its organ and systemic hazards are currently data deficient."
+  "Q1": "This chemical presents known significant hazards across multiple categories, including carcinogenicity, mutagenicity and reproductive hazards, environmental hazards, inhalation hazards, and dermal and eye hazards (Tier 1). Oral hazards are also noted (Tier 2). Endocrine disruption hazards are based on scientific literature and predictive models (Tier 3), while organ and systemic hazards have insufficient data for assessment (Tier 4).",
+  "Q2": "Benzal chloride does not appear on any official lists of concern or low hazard, which is not surprising given its defined hazard profile and that it is not extensively data deficient.",
+  "Q3": "With 1,465 literature references and a well-defined molecular structure, this chemical is reasonably well-characterized in scientific literature. While it lacks comprehensive evaluations from IRIS or PPRTV, there are 10 toxicology records available, indicating some toxicological study, and only one hazard class is data deficient."
 }

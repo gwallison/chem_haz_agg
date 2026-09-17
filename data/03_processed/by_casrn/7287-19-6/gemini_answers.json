@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits several recognized hazards (Tier 1) across environmental, oral, and organ/systemic classes according to GHS. Additionally, it shows evidence of carcinogenicity, mutagenicity, reproductive, endocrine disruption, inhalation, and dermal/eye hazards based on an expanded assessment (Tier 2).",
-  "Q2": "Prometryn is listed by TEDX as a potential endocrine disruptor and is recognized by the EPA as an active ingredient in pesticides, highlighting its biological activity and potential for health and environmental effects.",
-  "Q3": "This chemical is very well characterized, supported by a high number of scientific literature references and toxicity records, and confirmed by a formal evaluation through the EPA's Integrated Risk Information System (IRIS)."
+  "Q1": "Prometryn exhibits significant known hazards (Tier 1) for acute and chronic environmental impacts, as well as dermal/eye and organ/systemic effects. Additionally, it shows potential concerns (Tier 2) for carcinogenicity, mutagenicity, reproductive, endocrine disruption, inhalation, and oral hazards based on an expanded scientific perspective beyond GHS classifications.",
+  "Q2": "Prometryn is identified on two key lists of concern: the TEDX list, which flags it as a potential endocrine disruptor, and the EPA's list of Pesticide Active Ingredients, reflecting its primary use.",
+  "Q3": "Prometryn is exceptionally well-characterized, evidenced by over 5,800 scientific literature references, a precisely defined molecular structure, and rigorous evaluation by the EPA's IRIS program. Its comprehensive hazard profile is supported by 117 toxicity records, indicating no significant data deficiencies across its hazard tiers."
 }

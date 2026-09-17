@@ -1,5 +1,5 @@
 {
-    "Q1": "1-Decene is associated with known hazards (Tier 1) for environmental, inhalation, and oral exposures based on GHS classifications. Expanded perspectives (Tier 2) indicate potential carcinogenicity, mutagenicity, reproductive, dermal, and eye hazards, while organ and systemic hazards are data deficient (Tier 4).",
-    "Q2": "1-Decene does not appear on any official Lists of Concern or Lists of Low Hazard.",
-    "Q3": "With 10,000 scientific literature references and a well-defined molecular structure, 1-Decene appears broadly characterized. However, its hazard profile has significant gaps, lacking formal EPA evaluations (IRIS/PPRTV), having no recorded toxicity values in ToxValDB, and showing data deficiency for organ and systemic hazards."
+  "Q1": "This chemical has several known hazards (Tier 1) based on GHS, including acute environmental, inhalation, oral, and skin hazards. An expanded perspective indicates potential Carcinogenicity, Mutagenicity, and Reproductive hazards (Tier 2), while endocrine disruption appears to be of low to moderate concern (Tier 3). Data for organ and systemic hazards are deficient (Tier 4).",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. However, the presence of data deficient classifications suggests that its absence from concern lists may be due to a lack of study rather than confirmed safety.",
+  "Q3": "With 10,000 literature references, this chemical is well-studied in the scientific literature and has a clearly defined molecular structure. However, there are no specific records for its toxicity in the EPA's ToxValDB, nor has it undergone rigorous evaluation by IRIS or PPRTV, indicating gaps in its hazard characterization."
 }

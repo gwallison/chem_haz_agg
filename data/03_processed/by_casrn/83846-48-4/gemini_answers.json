@@ -1,5 +1,5 @@
 {
-  "Q1": "The provided data does not include any hazard tier classifications for this chemical, indicating a significant lack of evaluated hazard information across all categories.",
-  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the absence of hazard tier data, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
-  "Q3": "The chemical's molecular formula is specific, indicating a well-defined structure. While there are a moderate number of scientific literature references (129), toxicological characterization is very limited, with no records of toxicity values or evaluations by IRIS or PPRTV."
+    "Q1": "No specific hazard tier data is available for this chemical across any hazard class (e.g., Carcinogenicity, Mutagenicity, Reproductive hazards; Endocrine disruption hazards; Environmental hazards; Inhalation, Oral, Dermal, Eye, Organ, and Systemic hazards). This indicates a complete data deficiency, meaning its potential hazards are currently unknown.",
+    "Q2": "This chemical does not appear on any known lists of concern or low hazard. Given the complete absence of hazard tier information and toxicology data, this likely reflects a lack of comprehensive study rather than confirmed safety.",
+    "Q3": "While this chemical has a defined molecular formula and is not a UVCB, its hazard profile is poorly characterized. It has a limited number of scientific literature references (129), no toxicology records, and has not undergone comprehensive evaluations by programs like IRIS or PPRTV, indicating significant data gaps across all hazard classes."
 }

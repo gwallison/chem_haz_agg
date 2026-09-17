@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical has an entirely data-deficient hazard profile, with no information available across any of the assessed hazard classes (e.g., carcinogenicity, environmental, oral, dermal, or organ system hazards).",
-  "Q2": "This chemical does not appear on any lists of concern or low hazard. The absence from these lists, combined with a data-deficient hazard profile, suggests that it has not been extensively studied rather than confirmed as safe.",
-  "Q3": "This chemical is poorly characterized from a hazard perspective. While it has a moderate number of scientific literature references (175), it has no records in the EPA's aggregated toxicity database (ToxValDB), nor has it undergone rigorous evaluation by IRIS or PPRTV. Its hazard profile is entirely data-deficient."
+  "Q1": "This chemical has no hazard information available within our tiered system. This indicates a significant lack of data regarding its potential hazards across all categories, making a comprehensive assessment impossible.",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the absence of hazard tier data, this likely reflects a lack of study rather than confirmed safety.",
+  "Q3": "With 175 literature references, this chemical has a moderate level of general scientific documentation. However, the absence of comprehensive evaluations by IRIS or PPRTV, and zero aggregated toxicity values, indicate a significant lack of detailed toxicological characterization."
 }

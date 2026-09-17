@@ -1,5 +1,5 @@
 {
-  "Q1": "No specific hazard tier profile information was provided for this chemical.",
-  "Q2": "This chemical appears on the TEDX list as a potential endocrine disruptor and is addressed by EPA's Drinking Water Standards, indicating regulatory attention due to potential health concerns.",
-  "Q3": "This chemical is very well characterized, with over 9,000 scientific literature references, a clearly defined molecular structure, and a thorough evaluation by the EPA's Integrated Risk Information System (IRIS). However, despite this extensive study, it has no records in the EPA ToxValDB, which aggregates toxicity values from various programs."
+    "Q1": "The tier profile for this chemical is not available, meaning specific hazard classifications across the defined tiers are not provided.",
+    "Q2": "This chemical is listed on the TEDX list as a potential endocrine disruptor and is subject to EPA's Drinking Water Standards and health advisories, indicating regulatory concern regarding its presence in drinking water. It does not appear on any lists of low hazard.",
+    "Q3": "This chemical is very well characterized, with a well-defined structure and extensive scientific literature. It has undergone a rigorous hazard assessment by the EPA's IRIS program, though it shows no aggregated toxicity records in the broader EPA ToxValDB."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical has known dermal and eye hazards (Tier 1). It also shows potential carcinogenicity, mutagenicity, reproductive hazards, environmental hazards, and inhalation hazards (Tier 2), based on expanded scientific data. However, there are significant data gaps for endocrine disruption, oral, and organ/systemic hazards (Tier 4).",
-  "Q2": "This chemical is listed as a 'Substance added to Food' by the EPA and appears on the FDA's 'Generally Recognized As Safe' (GRAS) list, indicating it is generally considered to be of low concern in specific applications.",
-  "Q3": "With 376 literature references and 22 toxicity records, this chemical has a moderate level of study, though it lacks evaluation by major programs like IRIS or PPRTV. Its molecular formula indicates some compositional variability, and significant data gaps remain for several hazard classes."
+    "Q1": "This chemical has a known hazard for skin and eye irritation based on GHS classification. An expanded perspective indicates potential hazards for carcinogenicity/mutagenicity/reproductive toxicity, environmental concerns, and inhalation. However, it is data deficient for endocrine disruption, oral toxicity, and organ/systemic hazards.",
+    "Q2": "The chemical appears on the EPA's \"Substances Added to Food\" inventory and the FDA's \"GRAS list,\" indicating it is generally considered of low concern.",
+    "Q3": "This chemical is not fully characterized; its molecular formula indicates unspecified composition, and it has a moderate number of scientific references. Significant data gaps exist across several hazard classes, and it has not undergone comprehensive evaluation by rigorous EPA programs like IRIS or PPRTV."
 }

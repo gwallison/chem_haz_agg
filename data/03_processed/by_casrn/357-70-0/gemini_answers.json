@@ -1,5 +1,5 @@
 {
-  "Q1": "Galanthamine presents known GHS-level hazards for environmental, inhalation, oral, and organ/systemic toxicity. It also shows expanded perspectives on endocrine disruption, dermal, and eye hazards. Carcinogenicity, mutagenicity, and reproductive hazards are currently data deficient.",
-  "Q2": "Galanthamine does not appear on any identified Lists of Concern or Lists of Low Hazard.",
-  "Q3": "With over 5,400 literature references, Galanthamine is a well-studied chemical with a clearly defined molecular structure. However, it lacks comprehensive toxicological evaluation by major programs like IRIS or PPRTV, and has no records in the EPA ToxValDB, indicating a significant gap in structured hazard assessment data despite extensive scientific interest."
+  "Q1": "This chemical exhibits Known Hazards (Tier 1) for acute and chronic environmental effects, inhalation, oral, dermal and eye, and organ/systemic hazards, based on official GHS classifications. Endocrine disruption hazards are identified through an Expanded Perspective (Tier 2), indicating potential concerns from scientific literature beyond GHS. However, data for carcinogenicity, mutagenicity, and reproductive hazards are deficient (Tier 4).",
+  "Q2": "This chemical does not appear on any lists of concern or lists of low hazard.",
+  "Q3": "While the chemical is structurally well-defined and extensively studied in general scientific literature (5,416 references, well above average), its hazard profile is notably incomplete. It lacks formal evaluation by EPA's IRIS or PPRTV programs, has no toxicity value records in the EPA ToxValDB, and data for carcinogenicity, mutagenicity, and reproductive hazards are deficient."
 }

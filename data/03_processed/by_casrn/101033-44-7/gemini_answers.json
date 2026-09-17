@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits potential hazards for inhalation and dermal/eye exposure based on an expanded scientific perspective (Tier 2). However, its hazard profiles for carcinogenicity, mutagenicity, reproductive toxicity, endocrine disruption, environmental impact, oral toxicity, and organ/systemic effects are largely data deficient (Tier 4).",
-  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the significant number of data-deficient hazard classifications, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
-  "Q3": "The chemical possesses a well-defined molecular structure and is mentioned in a moderate number of scientific literature references (99). However, it lacks comprehensive toxicological assessments from major regulatory bodies and has no toxicity records in the EPA ToxValDB, indicating a significant lack of detailed hazard characterization."
+  "Q1": "This chemical presents known dermal and eye hazards (Tier 1) and potential inhalation hazards (Tier 2). However, its hazard profile is largely data deficient (Tier 4) for carcinogenicity, mutagenicity, reproductive, endocrine disruption, environmental, oral, and organ/systemic effects.",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. The numerous data-deficient hazard classifications suggest this absence may be due to a lack of study rather than confirmed safety.",
+  "Q3": "With 99 scientific literature references and no records in the EPA ToxValDB, this chemical has a limited research history and sparse toxicological data. Its hazard profile is significantly incomplete, with no formal EPA assessments and most hazard classes classified as data deficient."
 }

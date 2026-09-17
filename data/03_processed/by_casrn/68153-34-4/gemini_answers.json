@@ -1,5 +1,5 @@
 {
-  "Q1": "No hazard tier profile is available for this chemical. Therefore, its specific hazard classifications across carcinogenicity, reproductive toxicity, endocrine disruption, environmental, inhalation, oral, dermal, and organ system hazards cannot be assessed through this tiered system.",
-  "Q2": "This chemical does not appear on any lists of concern or lists of low hazard. Given the absence of hazard tier data and other indicators of limited study, this suggests a lack of information rather than confirmed safety or benign nature.",
-  "Q3": "This chemical is extremely poorly characterized, with no scientific literature references or toxicology records available. Its molecular formula is unspecified, and it is categorized as a \"Manual Registration\" and \"Registered Concept,\" indicating an ill-defined structure rather than a specific chemical entity."
+  "Q1": "This chemical has an empty Tier Profile, meaning there are no hazard classifications available. This indicates that it is currently data deficient for all hazard classes, with insufficient information to make any confident hazard assessments.",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the complete absence of hazard classifications, this likely reflects a lack of study rather than confirmed safety.",
+  "Q3": "This chemical is extremely poorly characterized. There are no scientific literature references, its molecular formula is unspecified, and its substance class is described as a 'Manual Registration' and 'Registered Concept', indicating it's an ill-defined grouping rather than a specific chemical. It has no EPA IRIS or PPRTV assessments, and no toxicity records, confirming a severe lack of hazard data."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "2-tert-Butylphenol presents known (Tier 1) hazards according to GHS for acute and chronic environmental, inhalation, oral, dermal/eye, and organ/systemic effects. Additionally, it shows expanded perspective (Tier 2) concerns for carcinogenicity, mutagenicity, reproductive hazards, and endocrine disruption, reflecting data beyond current GHS classifications.",
-  "Q2": "This chemical is listed on the TEDX list as a potential endocrine disruptor, highlighting concerns based on scientific research, and is not featured on any lists of low hazard.",
-  "Q3": "With 2,870 literature references, 2-tert-Butylphenol is extensively studied and has a well-defined molecular structure. While it has 12 toxicological records, it has not been formally assessed by comprehensive programs such as EPA's IRIS or PPRTV."
+  "Q1": "This chemical presents known hazards (Tier 1) for environmental, inhalation, dermal/eye, and organ/systemic toxicity based on GHS classifications. It also shows expanded hazard perspectives (Tier 2) for carcinogenicity/mutagenicity/reproductive toxicity, endocrine disruption, and oral toxicity, indicating potential concerns beyond current GHS classifications.",
+  "Q2": "This chemical is identified on the TEDX list as a potential endocrine disruptor. It does not appear on any lists specifically classifying it as low hazard.",
+  "Q3": "This chemical is relatively well-characterized, with over 2,800 scientific literature references and a defined molecular structure. While it has not undergone the most rigorous EPA evaluations (IRIS or PPRTV), it possesses a moderate number of aggregated toxicity records (12), suggesting a reasonable amount of toxicological study."
 }

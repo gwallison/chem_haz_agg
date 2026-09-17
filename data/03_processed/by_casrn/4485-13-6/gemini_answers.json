@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical's hazard profile is largely data deficient (Tier 4) across most classes, including carcinogenicity, mutagenicity, reproductive hazards, environmental, inhalation, oral, dermal, eye, and organ/systemic hazards. The only exception is endocrine disruption, which is rated as a demonstrated low/moderate hazard (Tier 3).",
-  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the significant data deficiencies in its hazard profile, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
-  "Q3": "This chemical is poorly characterized, particularly regarding its hazard profile. It has a low number of scientific literature references (42), has not undergone rigorous evaluations by IRIS or PPRTV, and has no toxicity records in the EPA ToxValDB. Furthermore, most of its hazard classes are rated as data deficient (Tier 4)."
+  "Q1": "The chemical's hazard profile is largely data deficient (Tier 4) for carcinogenicity, mutagenicity, reproductive hazards, environmental impact, inhalation, oral, dermal, eye, and organ/systemic effects. However, it demonstrates a low to moderate hazard for endocrine disruption (Tier 3).",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the prevalence of data deficient hazard classifications, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
+  "Q3": "This chemical is poorly characterized, with a very limited number of scientific references and no toxicity records. It has not undergone rigorous evaluations by IRIS or PPRTV, indicating a significant lack of comprehensive hazard assessment."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "Trichlorofluoromethane presents known hazards related to carcinogenicity, mutagenicity, reproductive effects, and organ/systemic toxicity (Tier 1). It also has an expanded hazard profile for environmental, inhalation, and dermal/eye concerns (Tier 2). Data regarding endocrine disruption are currently deficient (Tier 4).",
-  "Q2": "Trichlorofluoromethane is identified as a chemical of concern on the EPA's Drinking Water Standard and Health Advisories Table, indicating its relevance for regulatory assessment in drinking water.",
-  "Q3": "This chemical is exceptionally well-characterized, evidenced by a high number of scientific literature references (over 9,800), comprehensive evaluations by both the EPA's IRIS and PPRTV programs, and a robust set of toxicity values (84 records). Its well-defined molecular structure further supports its thorough characterization."
+  "Q1": "This chemical presents known hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive effects, environmental impact, and organ/systemic toxicity. It also shows potential hazards (Tier 2) for inhalation and dermal/eye exposure. Oral hazards are considered low to moderate (Tier 3), but data regarding endocrine disruption is currently deficient (Tier 4).",
+  "Q2": "Trichlorofluoromethane is identified as a concern by the EPA's Drinking Water Standard.",
+  "Q3": "This chemical is extensively characterized, with a large body of scientific literature and toxicity records. Its molecular structure is well-defined, and it has undergone rigorous evaluation by the EPA's Integrated Risk Information System (IRIS) and Provisional Peer-Reviewed Toxicity Value (PPRTV) programs, indicating a well-studied hazard profile despite a data gap in endocrine disruption."
 }

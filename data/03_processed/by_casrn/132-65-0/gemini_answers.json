@@ -1,5 +1,5 @@
 {
-  "Q1": "Dibenzothiophene exhibits known GHS-classified hazards for acute and chronic environmental, inhalation, oral, dermal, eye, and organ/systemic toxicity. Furthermore, an expanded perspective indicates potential carcinogenicity, mutagenicity, reproductive toxicity, and endocrine disruption concerns based on scientific literature or other regulatory data.",
-  "Q2": "This chemical is recognized on the TEDX list as a potential endocrine disruptor, indicating specific concerns regarding its impact on hormonal systems. No lists identifying it as a low hazard chemical were found.",
-  "Q3": "Dibenzothiophene is extensively characterized in scientific literature with 14,000 references and a well-defined molecular structure. While it has undergone meaningful toxicological study, including a Provisional Peer-Reviewed Toxicity Value (PPRTV), it has not received the most comprehensive evaluation from EPA's IRIS program."
+  "Q1": "This chemical exhibits several significant hazards, with GHS-recognized (Tier 1) classifications for environmental, inhalation, dermal/eye, and organ/systemic hazards. An expanded perspective (Tier 2) indicates concerns for carcinogenicity, mutagenicity, reproductive hazards, and endocrine disruption.",
+  "Q2": "This chemical is identified on the TEDX list as a potential endocrine disruptor. It does not appear on any lists designating it as a low hazard chemical.",
+  "Q3": "Dibenzothiophene is relatively well-characterized, evidenced by over 14,000 scientific literature references and a well-defined molecular structure. Its hazard profile is quite complete, with no data deficient categories, and it has undergone meaningful toxicological study as indicated by a Provisional Peer-Reviewed Toxicity Value (PPRTV)."
 }

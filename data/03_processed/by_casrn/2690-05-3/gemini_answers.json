@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical's oral hazards are demonstrated to be low to moderate. However, its carcinogenicity, mutagenicity, reproductive, environmental, endocrine disruption, inhalation, dermal, eye, organ, and systemic hazards are all categorized as data deficient, meaning insufficient information exists for a confident assessment.",
-  "Q2": "This chemical is included on the EPA PFAS 2024 list, identifying it as a per- and polyfluoroalkyl substance (PFAS) of potential concern. It does not appear on any recognized lists of low hazard.",
-  "Q3": "This chemical is poorly characterized, with only 3 literature references and no records in the EPA ToxValDB, IRIS, or PPRTV databases. A majority of its hazard classes are also categorized as data deficient, indicating significant gaps in its hazard profile."
+  "Q1": "The chemical's hazard profile is largely undefined, with most classes (Carcinogenicity, Mutagenicity and Reproductive hazards; Environmental; Endocrine disruption; Inhalation; Dermal and eye; Organ and systemic hazards) being data deficient (Tier 4). Oral hazards, however, are categorized as demonstrating low to moderate concern (Tier 3).",
+  "Q2": "This chemical is included on the EPA PFAS 2024 list, which identifies per- and polyfluorofluoroalkyl substances, indicating a significant regulatory concern. It does not appear on any lists of low hazard.",
+  "Q3": "This chemical is poorly characterized, with only 3 literature references and no records in the EPA's ToxValDB, suggesting a significant lack of toxicological data. Furthermore, it has not undergone rigorous evaluations by IRIS or PPRTV, and most of its hazard classes are flagged as data deficient."
 }

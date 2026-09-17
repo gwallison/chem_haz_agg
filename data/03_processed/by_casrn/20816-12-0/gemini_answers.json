@@ -1,5 +1,5 @@
 {
-  "Q1": "Osmium tetroxide presents known (Tier 1) hazards for inhalation, oral, dermal/eye, and organ/systemic exposures, based on GHS classifications. It also shows expanded (Tier 2) concerns for carcinogenicity, mutagenicity, reproductive, and environmental hazards. Endocrine disruption hazards remain data deficient (Tier 4).",
-  "Q2": "Osmium tetroxide is not identified on any major lists of concern or low hazard.",
-  "Q3": "Osmium tetroxide appears to be a relatively well-studied chemical, with over 5,000 scientific literature references and a well-defined molecular structure. While it has a moderate number of toxicity records, it has not undergone the rigorous toxicological evaluations by EPA's IRIS or PPRTV programs."
+  "Q1": "This chemical has recognized GHS hazards (Tier 1) for inhalation, oral, dermal/eye, and organ/systemic toxicity. Carcinogenicity, mutagenicity, reproductive, and environmental hazards are also identified based on broader scientific data (Tier 2). Data for endocrine disruption hazards are currently insufficient for assessment (Tier 4).",
+  "Q2": "Osmium tetroxide does not appear on any common lists of concern or lists of low hazard. The absence from these lists may not necessarily indicate low risk, given the significant GHS-recognized hazards.",
+  "Q3": "This chemical is well-characterized, with over 5,000 scientific literature references and a specific molecular formula and substance class. While it lacks full EPA IRIS or PPRTV assessments, it has a moderate number of aggregated toxicity values, indicating a reasonable level of toxicological study."
 }

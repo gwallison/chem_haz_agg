@@ -1,5 +1,5 @@
 {
-  "Q1": "Sodium pentachlorophenate is characterized by known hazards (Tier 1) across multiple categories, including carcinogenicity, mutagenicity, reproductive hazards, environmental impact, inhalation, oral, dermal, eye, and organ/systemic effects. However, data regarding its potential for endocrine disruption are currently deficient (Tier 4), indicating an area of unknown risk.",
-  "Q2": "Sodium pentachlorophenate does not appear on any lists of concern or low hazard.",
-  "Q3": "This chemical is relatively well-characterized, with over 2,300 scientific literature references and a defined molecular formula. While it has not been evaluated by IRIS or PPRTV, it has 12 toxicity value records in the ToxValDB, indicating a moderate level of toxicological study, though data for endocrine disruption are noted as deficient."
+  "Q1": "Sodium pentachlorophenate presents numerous established hazards, including carcinogenicity, mutagenicity, reproductive toxicity, and acute toxicity via oral, dermal, and inhalation routes, as well as environmental and organ-specific toxicity (all Tier 1). However, data regarding its endocrine disruption potential are currently insufficient, resulting in a Tier 4 classification.",
+  "Q2": "Sodium pentachlorophenate does not appear on any specified lists of concern or low hazard.",
+  "Q3": "This chemical is well characterized structurally and has been extensively studied in the scientific literature, with 2,319 references in SciFinder. While it has a moderate number of toxicology records (12) and its hazard profile is largely complete with only one data-deficient category (EDC Tier 4), it has not undergone the comprehensive IRIS or PPRTV evaluations."
 }

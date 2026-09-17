@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits expanded potential concerns for environmental, oral, and dermal/eye hazards (Tier 2). However, significant data gaps exist for carcinogenicity, mutagenicity, reproductive hazards, endocrine disruption, inhalation, and organ/systemic hazards (Tier 4).",
-  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the significant data deficiencies in its hazard profile, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
-  "Q3": "This chemical is very poorly characterized, evidenced by zero literature references, an unspecified molecular formula, categorization as a 'Registered Concept,' and no toxicological records. It also lacks evaluation by rigorous programs like IRIS or PPRTV, and has numerous data deficient hazard classes."
+  "Q1": "This chemical exhibits potential environmental, oral, and dermal/eye hazards, as indicated by an expanded perspective beyond GHS classifications. However, data is deficient for carcinogenicity, mutagenicity, and reproductive hazards; endocrine disruption; inhalation; and organ/systemic hazards.",
+  "Q2": "This chemical does not appear on any lists of concern or low hazard. Given the significant number of data-deficient hazard classifications, its absence from concern lists likely reflects a lack of study rather than confirmed safety.",
+  "Q3": "This chemical is poorly characterized, with no scientific literature references or toxicity records, and an \"Unspecified\" molecular formula. Its classification as a \"Registered Concept\" further indicates a lack of specific definition, aligning with multiple data-deficient hazard tiers."
 }

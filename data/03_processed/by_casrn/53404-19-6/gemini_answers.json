@@ -1,5 +1,5 @@
 {
-    "Q1": "The chemical exhibits potential Carcinogenicity, Mutagenicity, or Reproductive (CMR) hazards based on an expanded perspective (Tier 2). However, data is deficient for environmental, endocrine disruption, inhalation, oral, dermal/eye, and organ/systemic hazards, indicating significant knowledge gaps.",
-    "Q2": "This chemical is listed on California's Proposition 65, indicating it is known to cause cancer, birth defects, or other reproductive harm. It is not currently identified on any lists as a low-hazard chemical.",
-    "Q3": "This chemical is poorly characterized, with only 46 literature references and zero toxicity records in the EPA ToxValDB, placing it well below average for studied chemicals. It lacks rigorous evaluation by programs like IRIS or PPRTV, and a majority of its hazard classes are designated as data deficient."
+  "Q1": "This chemical exhibits a Tier 2 rating for Carcinogenicity, mutagenicity, or reproductive hazards, suggesting potential concerns based on scientific literature or predictive models. For environmental, endocrine disruption, inhalation, oral, dermal/eye, and organ/systemic hazards, the chemical is classified as data deficient (Tier 4).",
+  "Q2": "This chemical is identified on California's Proposition 65 list, which includes substances known to cause cancer, birth defects, or other reproductive harm. No lists indicating low hazard were identified.",
+  "Q3": "This chemical is poorly characterized, with a low number of scientific literature references and no toxicity values in the EPA ToxValDB. It has not been formally evaluated by comprehensive programs like EPA's IRIS or PPRTV, and most of its hazard categories are designated as data deficient."
 }

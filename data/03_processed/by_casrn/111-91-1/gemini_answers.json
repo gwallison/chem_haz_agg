@@ -1,5 +1,5 @@
 {
-  "Q1": "Bis(2-chloroethoxy)methane has known hazards (Tier 1) for inhalation, oral, dermal/eye, and organ/systemic toxicity according to official GHS classifications. An expanded perspective (Tier 2) indicates potential carcinogenicity, mutagenicity, or reproductive hazards, while environmental and endocrine disruption hazards are demonstrated to be low to moderate (Tier 3).",
-  "Q2": "This chemical does not appear on any established lists of concern or low hazard.",
-  "Q3": "This chemical is relatively well-characterized, with a defined molecular structure and a moderate volume of scientific literature (445 references). Its hazard profile has been rigorously evaluated by both the EPA's IRIS and PPRTV programs, and it has substantial toxicity data, with 45 records in the ToxValDB."
+  "Q1": "This chemical has internationally recognized significant hazards (Tier 1) for inhalation, oral, dermal/eye, and organ/systemic toxicity. It also shows an expanded perspective (Tier 2) for carcinogenicity, mutagenicity, and reproductive hazards. Environmental and endocrine disruption hazards are demonstrated to be low to moderate (Tier 3).",
+  "Q2": "This chemical does not appear on any common lists of concern or low hazard. Given its detailed hazard profile, its absence from these lists is likely due to other factors rather than a lack of study.",
+  "Q3": "This chemical is very well characterized, possessing a specific molecular structure and classification. It has been thoroughly evaluated by the EPA's IRIS and PPRTV programs, and a substantial amount of toxicity data exists with 45 records in the ToxValDB."
 }

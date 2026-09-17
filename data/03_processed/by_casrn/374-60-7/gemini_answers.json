@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical has known (GHS-recognized) oral hazards, alongside expanded perspectives (beyond GHS) indicating potential environmental, inhalation, and dermal/eye hazards. However, significant data gaps exist for carcinogenicity/mutagenicity/reproductive hazards, endocrine disruption, and organ/systemic toxicity, all classified as data deficient (Tier 4).",
-  "Q2": "Perfluorobutylcyclohexane is identified on the EPA PFAS 2024 list, indicating it is a substance of concern due to its classification as a PFAS compound. There are no associated lists of low hazard.",
-  "Q3": "This chemical is poorly characterized, with only 32 literature references and no toxicity records in the EPA ToxValDB, indicating a severe lack of toxicological study. It has not undergone rigorous evaluations by EPA's IRIS or PPRTV programs, and multiple hazard classes are marked as data deficient (Tier 4)."
+  "Q1": "The chemical has known GHS hazards for dermal and eye contact (Tier 1). For environmental, inhalation, and oral hazards, more current data indicates potential concerns (Tier 2). However, there is insufficient information to assess carcinogenicity, mutagenicity, reproductive hazards, endocrine disruption, and organ/systemic hazards (Tier 4).",
+  "Q2": "This chemical is identified on the EPA PFAS 2024 list, which categorizes substances meeting the structural definition of PFAS. There are no indications it is considered a low hazard chemical.",
+  "Q3": "This chemical appears to be poorly characterized from a hazard perspective. With only 32 literature references and no toxicity records in the EPA ToxValDB, there is a significant lack of comprehensive toxicological data, as further highlighted by several data deficient (Tier 4) hazard classifications."
 }

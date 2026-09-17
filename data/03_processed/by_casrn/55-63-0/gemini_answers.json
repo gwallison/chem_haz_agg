@@ -1,5 +1,5 @@
 {
-  "Q1": "Trinitroglycerin presents significant known hazards (Tier 1) including carcinogenicity, mutagenicity, reproductive toxicity, and acute toxicity via environmental, inhalation, oral, dermal, eye, organ, and systemic exposure pathways. Its potential for endocrine disruption is assessed as a demonstrated low to moderate hazard (Tier 3).",
-  "Q2": "This chemical is recognized on a List of Concern by the EPA's Drinking Water Standard, indicating it is regulated as a potential contaminant in drinking water. It does not appear on any lists of low hazard.",
-  "Q3": "Trinitroglycerin is extensively characterized, supported by 24,000 scientific literature references and a specific molecular structure. Its hazard profile is further evidenced by 80 toxicity records in the EPA's ToxValDB and an EPA Provisional Peer-Reviewed Toxicity Value, indicating substantial toxicological study."
+  "Q1": "Trinitroglycerin presents significant known hazards across most categories, rated Tier 1 for carcinogenicity, mutagenicity, and reproductive hazards, environmental, inhalation, oral, dermal and eye, and organ and systemic hazards. Its endocrine disruption potential is rated as a demonstrated low/moderate hazard (Tier 3).",
+  "Q2": "This chemical is listed on the EPA's Drinking Water Standard as a contaminant of concern. There are no associated lists indicating a low hazard profile for Trinitroglycerin.",
+  "Q3": "Trinitroglycerin is extensively characterized, with 24,000 scientific literature references, a well-defined molecular structure, and a Provisional Peer-Reviewed Toxicity Value (PPRTV) from the EPA. It also has a significant body of toxicological data, with 80 records in the EPA ToxValDB, indicating broad study across multiple programs."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits Tier 1 (Known Hazards) for carcinogenicity, mutagenicity, reproductive, environmental, and organ/systemic effects. It also has Tier 2 (Expanded Perspective) hazards for inhalation and dermal/eye exposure, with demonstrated low/moderate hazards (Tier 3) for endocrine disruption and oral exposure pathways.",
-  "Q2": "Pentetic acid does not appear on any known lists of concern or lists of low hazard.",
-  "Q3": "This chemical is extensively characterized, with 23,000 scientific literature references and a well-defined molecular structure as a small molecule. While it has not undergone EPA IRIS or PPRTV evaluations, it possesses some toxicological data with 8 records in the ToxValDB, and its hazard profile is complete with no Tier 4 (data deficient) classifications."
+  "Q1": "This chemical presents known hazards based on GHS classifications for carcinogenicity, mutagenicity, reproductive effects, environmental impact, dermal and eye effects, and organ/systemic toxicity (Tier 1). Inhalation and oral hazards are identified through an expanded perspective using current scientific data (Tier 2). Endocrine disruption is considered a low to moderate hazard (Tier 3).",
+  "Q2": "Pentetic acid does not appear on any recognized lists of concern or lists of low hazard.",
+  "Q3": "This chemical is structurally well-defined and extensively studied, with over 23,000 literature references. While it has not undergone the most rigorous EPA assessments (IRIS or PPRTV), its hazard profile is largely characterized with a moderate number of toxicity records, indicating minimal data deficiencies."
 }

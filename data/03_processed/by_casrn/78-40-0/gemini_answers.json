@@ -1,5 +1,5 @@
 {
-    "Q1": "Triethyl phosphate has officially recognized (Tier 1) hazards for carcinogenicity, mutagenicity, reproductive toxicity, oral toxicity, and organ/systemic toxicity. An expanded perspective (Tier 2) indicates potential hazards for inhalation, dermal, and eye exposure. Data on endocrine disruption hazards are insufficient (Tier 4), while environmental hazards are considered low to moderate (Tier 3).",
-    "Q2": "Triethyl phosphate is not found on the provided lists of concern or lists of low hazard.",
-    "Q3": "Triethyl phosphate is a well-defined small molecule with extensive scientific literature, cited in over 11,000 references. It exhibits a moderate level of toxicological study with 35 records in the ToxValDB, and while it has a single data-deficient hazard category (EDC4), it has not been evaluated by the highly rigorous EPA IRIS or PPRTV programs."
+  "Q1": "Triethyl phosphate presents known significant hazards (Tier 1) for carcinogenicity, mutagenicity, or reproductive toxicity, as well as for dermal/eye and organ/systemic effects. It also has expanded data (Tier 2) suggesting inhalation and oral hazards. Environmental hazards are considered low to moderate (Tier 3), but there is insufficient data to assess endocrine disruption potential (Tier 4).",
+  "Q2": "Triethyl phosphate does not appear on any common lists of concern or lists of low hazard.",
+  "Q3": "Triethyl phosphate is structurally well-defined and extensively studied, with 11,000 literature references and a substantial number of toxicity records. While it has not undergone the most comprehensive EPA evaluations (IRIS or PPRTV), its hazard profile is largely characterized, with only endocrine disruption lacking sufficient data."
 }

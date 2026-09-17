@@ -1,5 +1,5 @@
 {
-  "Q1": "Perfluoroindane's hazard profile indicates an expanded perspective of concern for environmental and oral hazards (Tier 2). However, data are deficient for carcinogenicity, mutagenicity, and reproductive hazards; endocrine disruption; inhalation; dermal and eye; and organ and systemic hazards (Tier 4).",
-  "Q2": "Perfluoroindane is on the EPA PFAS 2024 list of concern, identifying it as a per- and polyfluoroalkyl substance potentially subject to reporting requirements. No lists of low hazard were identified for this chemical.",
-  "Q3": "This chemical is not well characterized; it has a low number of literature references (75) and zero aggregated toxicity records. It has not undergone rigorous evaluation by IRIS or PPRTV, and its hazard profile reflects this with data deficient classifications for five out of seven hazard classes."
+    "Q1": "This chemical's hazard profile is largely data deficient for carcinogenicity, mutagenicity, reproductive, endocrine disruption, inhalation, dermal/eye, and organ/systemic hazards. However, it shows potential environmental and oral hazards based on an expanded perspective beyond official GHS classifications.",
+    "Q2": "This chemical is included on the EPA PFAS 2024 list of concern, indicating potential regulatory attention due to its classification as a per- and polyfluoroalkyl substance. There are no known lists classifying it as a low hazard material.",
+    "Q3": "This chemical is not extensively characterized, with 75 literature references falling below the median for similar compounds. It lacks rigorous EPA assessments (IRIS or PPRTV) and has no toxicological records in the EPA ToxValDB, consistent with its many data deficient hazard classifications."
 }

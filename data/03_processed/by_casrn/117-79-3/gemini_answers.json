@@ -1,5 +1,5 @@
 {
-  "Q1": "2-Aminoanthraquinone is a Tier 1 chemical due to known carcinogenicity, mutagenicity, or reproductive toxicity (CMR). While some hazard classes like environmental, endocrine disruption, and oral hazards show demonstrated low/moderate concern (Tier 3), significant data gaps (Tier 4) exist for inhalation, dermal/eye, and organ/systemic hazards.",
-  "Q2": "This chemical is listed on California's Proposition 65, indicating it is known to cause cancer, birth defects, or other reproductive harm.",
-  "Q3": "With 1,633 SciFinder references and a defined molecular structure, this chemical is well-studied in the scientific literature. While it has a moderate number of aggregated toxicity records (14 ToxValDB entries), it lacks comprehensive EPA IRIS or PPRTV assessments, and specific hazard areas remain data deficient."
+  "Q1": "This chemical has a known hazard for Carcinogenicity, Mutagenicity, and Reproductive toxicity (Tier 1). It shows demonstrated low to moderate hazards for environmental, endocrine disruption, and oral exposure (Tier 3). However, there are significant data gaps for inhalation, dermal/eye, and organ/systemic hazards (Tier 4).",
+  "Q2": "This chemical is listed on California's Proposition 65 as a chemical known to cause cancer, birth defects, or other reproductive harm. There are no indications it is considered a low hazard substance.",
+  "Q3": "This chemical is structurally well-defined and has a relatively high number of scientific literature references (1633), suggesting a good level of study. While it has a moderate number of toxicity records (14), it lacks comprehensive evaluations by programs like EPA's IRIS or PPRTV, and several hazard classes remain data deficient."
 }

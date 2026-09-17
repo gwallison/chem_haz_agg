@@ -1,5 +1,5 @@
 {
-  "Q1": "N-Methyldiethanolamine exhibits known GHS-recognized carcinogenicity, mutagenicity, or reproductive toxicity (CMR Tier 1). It also shows potential environmental and endocrine disruption concerns (Tier 2). However, significant data gaps exist regarding its inhalation, and organ and systemic hazards (Tier 4).",
-  "Q2": "N-Methyldiethanolamine is identified as a potential endocrine disruptor on the TEDX list of concern. There are no listed \"low hazard\" designations, indicating this chemical is not generally considered to be of low concern.",
-  "Q3": "While N-Methyldiethanolamine is extensively cited in scientific literature (13,000 references) and is a structurally well-defined small molecule, its hazard profile is incomplete. It lacks comprehensive EPA toxicological evaluations (IRIS, PPRTV) and has sparse toxicity data (4 records), contributing to data deficiencies for several hazard classes."
+  "Q1": "N-Methyldiethanolamine presents known significant hazards, including carcinogenicity, mutagenicity, or reproductive toxicity (CMR Tier 1) and dermal/eye hazards (SKN Tier 1). It also shows potential environmental and endocrine disruption concerns (Tier 2). Data is deficient for inhalation and organ/systemic hazards, while oral hazards are considered low to moderate.",
+  "Q2": "This chemical is listed on the TEDX list of Potential Endocrine Disruptors, indicating scientific evidence of endocrine disruption concerns.",
+  "Q3": "With 13,000 literature references, N-Methyldiethanolamine is extensively studied in scientific literature. However, it has not undergone the most rigorous EPA hazard assessments (IRIS or PPRTV) and has only a moderate number of aggregated toxicity values, with data deficiencies noted for some hazard classes."
 }

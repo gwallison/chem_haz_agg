@@ -1,5 +1,5 @@
 {
-  "Q1": "Dimethipin has a GHS-recognized known hazard for oral exposure (ORL1) and expanded hazards for carcinogenicity, mutagenicity, or reproductive effects (CMR2). While environmental and endocrine disruption hazards are assessed as low/moderate (ENV3, EDC3), there are significant data gaps for inhalation, dermal/eye, and organ/systemic hazards (IHL4, SKN4, OGN4).",
-  "Q2": "Dimethipin is recognized by the EPA as an active pesticide ingredient, indicating its intended biological activity and regulatory scrutiny. It does not appear on any lists specifically designating it as a low-hazard chemical.",
-  "Q3": "Dimethipin is reasonably well-characterized, with 543 literature references and 69 toxicological records, indicating substantial study. Its hazard profile is robust due to a formal evaluation by EPA's IRIS program, although some data gaps remain for inhalation, dermal/eye, and organ/systemic hazards."
+  "Q1": "This chemical exhibits potential concerns (Tier 2) for carcinogenicity, mutagenicity, reproductive hazards, and oral hazards. It is categorized as having low to moderate hazard (Tier 3) for environmental and endocrine disruption. However, significant data gaps (Tier 4) exist for inhalation, dermal/eye, and organ/systemic hazards.",
+  "Q2": "Dimethipin is recognized by the EPA as an active pesticide ingredient, indicating its specific biological activity. It is not found on any lists designating chemicals of low hazard.",
+  "Q3": "This is a well-defined small molecule with a moderate amount of scientific literature and substantial toxicity data, including a rigorous evaluation by the EPA's IRIS program. Despite this, specific data gaps still exist for its inhalation, dermal/eye, and organ/systemic hazards."
 }

@@ -1,5 +1,5 @@
 {
-    "Q1": "Isopropyl ether exhibits known hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive hazards, and organ/systemic effects. It also shows expanded hazards (Tier 2) for environmental, inhalation, and dermal/eye effects. Oral hazards are considered low to moderate (Tier 3), but data on endocrine disruption are insufficient (Tier 4).",
-    "Q2": "Isopropyl ether does not appear on any official lists of concern or lists indicating low hazard.",
-    "Q3": "This chemical is very well characterized, with over 9,700 scientific references and a well-defined molecular structure. While not evaluated by the EPA's most rigorous IRIS system, it does have a Provisional Peer-Reviewed Toxicity Value (PPRTV) and 77 toxicity value records, indicating significant toxicological study."
+  "Q1": "This chemical has known hazards (Tier 1) for carcinogenicity, mutagenicity, or reproductive toxicity (CMR), dermal and eye hazards (SKN), and organ/systemic toxicity (OGN). Expanded data (Tier 2) indicate potential acute and chronic environmental hazards (ENV) and inhalation hazards (IHL), while oral hazards (ORL) are considered low to moderate (Tier 3). Information regarding endocrine disruption hazards (EDC) is currently data deficient (Tier 4).",
+  "Q2": "Isopropyl ether is not found on any lists of concern or lists of low hazard.",
+  "Q3": "This chemical is very well characterized, with over 9,700 scientific literature references and a well-defined molecular structure. Although it has not been evaluated by the EPA's IRIS program, it does have a Provisional Peer-Reviewed Toxicity Value (PPRTV) and a substantial 77 toxicity records, indicating significant toxicological study across multiple programs."
 }

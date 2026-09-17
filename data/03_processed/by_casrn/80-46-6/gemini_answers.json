@@ -1,5 +1,5 @@
 {
-  "Q1": "The chemical exhibits multiple Tier 1 (Known Hazards) classifications for carcinogenicity/mutagenicity/reproductive hazards (CMR), environmental toxicity (ENV), oral toxicity (ORL), dermal/eye irritation (SKN), and organ/systemic effects (OGN). Additionally, it shows Tier 2 hazards for endocrine disruption (EDC) and inhalation (IHL), indicating potential concerns identified through expanded scientific review beyond GHS.",
-  "Q2": "This chemical is listed by the Endocrine Disruption Exchange (TEDX) as a potential endocrine disruptor, highlighting specific concerns in this area. No low hazard classifications were noted.",
-  "Q3": "With over 1,300 literature references and 26 toxicity value records, this chemical is notably well-studied, particularly given its well-defined molecular structure and substance class. Its hazard profile is also comprehensive, with no data-deficient classifications, despite lacking evaluation by rigorous EPA programs like IRIS or PPRTV."
+  "Q1": "This chemical presents known hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive toxicity, environmental concerns, skin/eye effects, and organ/systemic toxicity. Additionally, it shows expanded evidence (Tier 2) for endocrine disruption, inhalation toxicity, and oral toxicity.",
+  "Q2": "This chemical appears on the TEDX list, indicating its potential as an endocrine disruptor. There are no lists identifying it as a low-hazard substance.",
+  "Q3": "With over 1,300 literature references and a defined molecular structure, this chemical is relatively well-characterized. It also has a good number of toxicity records and no major data gaps in its hazard tier profile, though it has not undergone the most comprehensive EPA evaluations (IRIS/PPRTV)."
 }

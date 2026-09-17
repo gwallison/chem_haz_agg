@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits known hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive toxicity, as well as oral, dermal/eye, and organ/systemic toxicity based on GHS. Expanded data (Tier 2) also indicates potential environmental and inhalation hazards, while endocrine disruption shows a favorable safety profile (Tier 3).",
-  "Q2": "The chemical 2-Butanone oxime is not currently listed on any official \"Lists of Concern\" or \"Lists of Low Hazard.\"",
-  "Q3": "2-Butanone oxime is relatively well-characterized, with over 3,900 scientific literature references and a defined small molecule structure. It has been subject to meaningful toxicological study, evidenced by 39 toxicity records, and has no data-deficient (Tier 4) hazard classifications, though it lacks full IRIS or PPRTV evaluations."
+  "Q1": "This chemical has several known hazards (Tier 1 GHS classification) related to carcinogenicity, mutagenicity, or reproductive toxicity (CMR), oral exposure (ORL), dermal and eye contact (SKN), and organ/systemic effects (OGN). It also shows expanded hazards (Tier 2) for environmental impact (ENV) and inhalation (IHL), with demonstrated low to moderate endocrine disruption potential (EDC3).",
+  "Q2": "This chemical does not appear on any recognized lists of concern or lists of low hazard.",
+  "Q3": "2-Butanone oxime is relatively well-characterized, featuring a well-defined molecular structure and a substantial body of scientific literature with 3,944 references. While it has a good number of toxicity records (39), it has not undergone comprehensive evaluation by programs like the EPA's IRIS or PPRTV."
 }

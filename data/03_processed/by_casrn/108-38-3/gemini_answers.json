@@ -1,5 +1,5 @@
 {
-  "Q1": "M-Xylene is classified with known hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive, environmental, inhalation, oral, dermal/eye, and organ/systemic effects. Its potential for endocrine disruption, however, remains data deficient (Tier 4).",
-  "Q2": "M-Xylene is recognized as a chemical of concern by federal agencies, appearing on the EPA's Clean Water Act Hazardous Substances list and as a Hazardous Air Pollutant under the Clean Air Act. No low hazard classifications were identified for this chemical.",
-  "Q3": "This chemical is extensively characterized in the scientific literature, boasting over 33,000 references and a clearly defined small molecule structure. It also has a substantial toxicological profile with 126 records in the EPA ToxValDB, although it lacks formal IRIS or PPRTV assessments."
+  "Q1": "This chemical presents several known significant hazards, including Carcinogenicity, Mutagenicity and Reproductive hazards, environmental toxicity, inhalation toxicity, oral toxicity, dermal and eye hazards, and organ/systemic toxicity. There is, however, insufficient data to assess its potential for endocrine disruption.",
+  "Q2": "This chemical is listed under the Clean Water Act and as a Hazardous Air Pollutant, indicating it is recognized as a substance of concern by the EPA for both water and air quality.",
+  "Q3": "M-Xylene is well-characterized, with over 33,000 scientific literature references and 126 toxicity records, indicating extensive study. It is a clearly defined small molecule, and most of its hazard classes are well-documented, with only one class identified as data deficient."
 }

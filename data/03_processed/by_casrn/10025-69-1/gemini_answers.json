@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits known hazards (Tier 1) for carcinogenicity, mutagenicity and reproductive hazards, environmental, oral, dermal and eye, and organ and systemic toxicity. Inhalation hazards are also indicated based on an expanded perspective (Tier 2). However, data regarding endocrine disruption hazards are currently deficient (Tier 4).",
-  "Q2": "This chemical is not present on any listed \"Lists of Concern\" or \"Lists of Low Hazard.\" Given the data deficiency in its hazard profile for endocrine disruption, its absence from these lists may reflect a lack of comprehensive study rather than confirmed safety.",
-  "Q3": "Stannous chloride dihydrate is well-characterized in the scientific literature with a high number of references and a precisely defined molecular formula and substance class. While it has some toxicological data, its hazard profile is not exhaustively complete, lacking comprehensive evaluations by EPA IRIS or PPRTV programs and showing a data deficiency for endocrine disruption."
+  "Q1": "This chemical presents known significant hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive toxicity, environmental impacts, dermal and eye effects, and organ/systemic toxicity. Potential hazards (Tier 2) are identified for inhalation and oral exposure, while data for endocrine disruption is currently deficient (Tier 4).",
+  "Q2": "This chemical does not appear on any known lists of concern or lists of low hazard.",
+  "Q3": "This is a well-defined chemical with a specific molecular structure and has been extensively studied in scientific literature, with over 3,000 references. While it has some reported toxicological data, it has not undergone the most rigorous evaluations by the EPA (IRIS or PPRTV)."
 }

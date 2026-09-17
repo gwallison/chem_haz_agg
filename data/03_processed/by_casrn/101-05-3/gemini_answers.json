@@ -1,5 +1,5 @@
 {
-  "Q1": "Anilazine exhibits significant known hazards, including environmental, inhalation, dermal, and eye hazards (Tier 1). It also shows expanded concern for carcinogenicity, mutagenicity, or reproductive hazards (Tier 2). Data for organ and systemic hazards are deficient (Tier 4), while endocrine disruption and oral hazards are categorized as low to moderate (Tier 3).",
-  "Q2": "Anilazine is not currently featured on any recognized lists of concern or low hazard.",
-  "Q3": "This chemical is relatively well-characterized, with over 3,600 scientific literature references and a defined molecular formula. While it lacks rigorous EPA IRIS or PPRTV evaluations, it has a substantial number of toxicity records (56) in the EPA ToxValDB, indicating meaningful toxicological study across multiple programs."
+  "Q1": "Anilazine exhibits internationally recognized hazards for environmental impacts, inhalation, and dermal/eye exposure (Tier 1). It also shows potential carcinogenicity, mutagenicity, or reproductive hazards based on scientific literature (Tier 2). Data suggest low to moderate oral and endocrine disruption hazards (Tier 3), but information is insufficient to assess organ and systemic hazards (Tier 4).",
+  "Q2": "Anilazine does not appear on any common lists of concern or lists designating chemicals as low hazard.",
+  "Q3": "Anilazine is well-characterized, with a defined molecular structure and a substantial body of scientific literature (3,690 references). It has been studied across numerous toxicology programs, with 56 toxicity records, although it has not undergone the most comprehensive EPA assessments (IRIS or PPRTV)."
 }

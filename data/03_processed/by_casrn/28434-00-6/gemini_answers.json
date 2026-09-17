@@ -1,5 +1,5 @@
 {
-  "Q1": "S-Bioallethrin presents known hazards for oral and environmental toxicity (Tier 1), indicating official GHS recognition. An expanded perspective (Tier 2) suggests potential concerns for carcinogenicity, mutagenicity, reproductive toxicity, inhalation, and dermal/eye hazards based on more current data. While endocrine disruption hazards are considered low to moderate (Tier 3), data for organ and systemic hazards are deficient (Tier 4).",
-  "Q2": "S-Bioallethrin is not currently identified on any known lists of concern or low hazard.",
-  "Q3": "S-Bioallethrin is relatively well-characterized, with 684 scientific literature references and 126 toxicity records, placing it in the upper percentiles of our database for both measures. Its molecular structure is well-defined, though it has not undergone the comprehensive IRIS or PPRTV evaluations by the EPA."
+  "Q1": "S-Bioallethrin presents a known environmental hazard (Tier 1). Potential concerns for carcinogenicity, mutagenicity, reproductive, inhalation, oral, and dermal/eye hazards are indicated by an expanded review of scientific data (Tier 2). Endocrine disruption hazards are considered low to moderate (Tier 3), while data for organ and systemic hazards are currently insufficient for assessment (Tier 4).",
+  "Q2": "S-Bioallethrin does not appear on any common 'Lists of Concern' or 'Lists of Low Hazard'.",
+  "Q3": "This chemical is structurally well-defined and has a substantial number of toxicological records, indicating it has been studied across multiple programs. While not subject to the most rigorous EPA evaluations (IRIS/PPRTV), general scientific literature provides a moderate level of information."
 }

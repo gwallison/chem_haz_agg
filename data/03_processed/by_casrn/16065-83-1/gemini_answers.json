@@ -1,5 +1,5 @@
 {
-    "Q1": "Chromium (III) exhibits significant data deficiencies (Tier 4) across multiple hazard classes, including carcinogenicity, mutagenicity, reproductive, environmental, inhalation, oral, and organ/systemic hazards. However, potential endocrine disruption and dermal/eye hazards are identified at Tier 2, reflecting an expanded perspective beyond formal GHS classifications.",
-    "Q2": "Chromium (III) is identified on the TEDX list as a potential endocrine disruptor, indicating a specific area of concern. It does not appear on any lists recognizing chemicals of low hazard.",
-    "Q3": "Chromium (III) is a well-defined element with extensive scientific literature, boasting 20,000 references, and has undergone a rigorous evaluation by the EPA's IRIS program. Despite this, its hazard profile is incomplete, with many hazard classes still categorized as data deficient (Tier 4)."
+  "Q1": "This chemical has known GHS hazards for dermal and eye exposure (Tier 1) and shows potential endocrine disruption based on current scientific literature (Tier 2). However, for carcinogenicity, mutagenicity, reproductive, environmental, inhalation, oral, and organ/systemic hazards, there is insufficient data to make a confident assessment (Tier 4).",
+  "Q2": "This chemical is listed by The Endocrine Disruption Exchange (TEDX) as a potential endocrine disruptor. No lists indicate it is of low hazard.",
+  "Q3": "This chemical is extensively studied, with 20,000 literature references and a simple, well-defined elemental structure. Its hazards have undergone rigorous assessment by the EPA's IRIS program, and it has 29 toxicity records, indicating significant toxicological investigation; however, several hazard categories are still considered data deficient."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical presents known hazards (Tier 1) for acute and chronic environmental, oral, dermal, eye, and organ and systemic toxicity. An expanded perspective (Tier 2) indicates potential carcinogenicity, mutagenicity, reproductive, and inhalation hazards, while endocrine disruption hazards are assessed as low to moderate (Tier 3).",
-  "Q2": "Temephos is identified by the EPA as an active pesticide ingredient, signifying its intended biological activity.",
-  "Q3": "This chemical is well-characterized, with over 2,000 scientific literature references and a substantial number of toxicity value records, indicating significant toxicological study. It has a specific molecular formula and is not a UVCB substance or otherwise poorly defined."
+  "Q1": "This chemical has officially recognized (GHS Tier 1) significant hazards for environmental, dermal/eye, and organ/systemic effects. An expanded scientific perspective (Tier 2) also identifies potential carcinogenicity, mutagenicity, reproductive hazards, and inhalation and oral toxicity. Endocrine disruption hazards are demonstrated to be low or moderate (Tier 3).",
+  "Q2": "Temephos is listed by the EPA as an active pesticide ingredient, reflecting its intended biological activity. No specific lists of low hazard were identified for this chemical.",
+  "Q3": "Temephos is relatively well-characterized, with over 2000 scientific literature references and 77 toxicity records, placing it in the upper quartile for both measures among similar chemicals. It has a clearly defined molecular structure and substance class, though it has not undergone full IRIS or PPRTV evaluations by the EPA."
 }

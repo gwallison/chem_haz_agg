@@ -1,5 +1,5 @@
 {
-  "Q1": "Pentyl acetate has a known hazard for organ and systemic effects (Tier 1). Expanded perspectives indicate potential environmental, inhalation, and dermal/eye hazards (Tier 2). Data regarding carcinogenicity, mutagenicity, and reproductive hazards are currently deficient (Tier 4).",
-  "Q2": "Pentyl acetate appears on the EPA's Clean Water Act Hazardous Substances list and the SCIL Yellow Triangle list, indicating that it is considered a substance of concern with some identified hazard profile issues.",
-  "Q3": "Pentyl acetate is extensively studied in the scientific literature with over 6,700 references. While it has a moderate number of aggregated toxicity records, it lacks comprehensive toxicological evaluations from programs like EPA IRIS or PPRTV, and data are deficient for carcinogenicity, mutagenicity, and reproductive hazards."
+  "Q1": "This chemical presents known dermal, eye, organ, and systemic hazards (Tier 1). It also has expanded hazard indicators for acute/chronic environmental and inhalation effects (Tier 2). Endocrine disruption and oral hazards are categorized as low to moderate concern (Tier 3), while carcinogenicity, mutagenicity, and reproductive hazards are data deficient (Tier 4).",
+  "Q2": "Pentyl acetate appears on two lists of concern: the EPA's Clean Water Act list for hazardous substances and the SCIL Yellow Triangle list, indicating it meets Safer Choice criteria but has some hazard profile issues.",
+  "Q3": "This chemical is relatively well-characterized, with over 6,700 scientific literature references and a clearly defined molecular structure. While it has not undergone the rigorous IRIS or PPRTV evaluations, it has 14 toxicity value records, suggesting a moderate level of toxicological study."
 }

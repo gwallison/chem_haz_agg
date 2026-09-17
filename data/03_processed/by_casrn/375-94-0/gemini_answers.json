@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical's hazard profile is largely data deficient across several categories, including carcinogenicity, mutagenicity, reproductive hazards, endocrine disruption, inhalation, dermal/eye, and organ/systemic hazards. However, potential concerns are indicated for environmental and oral hazards, based on an expanded perspective beyond formal GHS classifications.",
-  "Q2": "1H-Perfluorononane is identified on the EPA PFAS 2024 list, indicating it is a substance of concern due to its classification as a per- and polyfluoroalkyl substance (PFAS). It is not listed as a low-hazard chemical.",
-  "Q3": "The chemical's hazard profile is poorly characterized, with an extremely low number of scientific literature references (4) and no recorded toxicology values in aggregated databases. This is further reflected by data deficiencies (Tier 4) in the majority of its hazard classes, despite being a well-defined small molecule."
+  "Q1": "This chemical shows potential environmental and oral hazards based on an expanded perspective (Tier 2). However, its carcinogenicity, mutagenicity, reproductive, endocrine disruption, inhalation, dermal/eye, and organ/systemic hazards are all data deficient (Tier 4).",
+  "Q2": "This chemical is identified on the EPA PFAS 2024 list of concern, indicating it meets the structural definition for PFAS chemicals.",
+  "Q3": "This chemical is very poorly characterized; with only 4 scientific literature references and zero toxicity records in EPA's ToxValDB, there are substantial data gaps for most hazard classes, and no comprehensive EPA hazard assessments have been performed."
 }

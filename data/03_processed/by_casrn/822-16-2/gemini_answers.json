@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits known environmental hazards, as well as known dermal and eye hazards (Tier 1). For all other hazard classes, including carcinogenicity, mutagenicity, reproductive hazards, endocrine disruption, inhalation, oral, and organ/systemic hazards, there is insufficient information for a confident assessment, indicating a data-deficient profile.",
-  "Q2": "This chemical appears on the SCIL Green Circle list and the FDA's Substances Added to Food inventory, indicating it is generally considered of low concern.",
-  "Q3": "While this chemical has a well-defined structure and a substantial number of literature references (15,000), its hazard profile is not extensively characterized. It lacks formal evaluation by programs like IRIS or PPRTV, has few toxicity value records, and shows significant data deficiencies across most hazard classes."
+  "Q1": "This chemical exhibits known environmental hazards and dermal/eye irritation (Tier 1). However, the hazard profile is significantly incomplete, with data gaps for carcinogenicity, mutagenicity, reproductive toxicity, endocrine disruption, inhalation, oral, and organ/systemic hazards (Tier 4).",
+  "Q2": "This chemical is generally considered of low concern, appearing on the SCIL Green Circle list and the EPA's Substances Added to Food inventory, indicating its favorable safety profile in certain contexts.",
+  "Q3": "With 15,000 scientific literature references, this chemical is extensively studied in general. However, its hazard characterization is incomplete, as evidenced by many data-deficient hazard classes and a relatively low number of aggregated toxicity records (6), and it has not undergone comprehensive evaluations by EPA programs like IRIS or PPRTV."
 }

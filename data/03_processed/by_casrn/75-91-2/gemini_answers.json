@@ -1,5 +1,5 @@
 {
-    "Q1": "The Tier Profile for tert-Butyl hydroperoxide indicates known, significant hazards across most categories, including carcinogenicity, mutagenicity, reproductive, environmental, inhalation, oral, dermal, eye, organ, and systemic effects (all Tier 1). However, data regarding its endocrine disruption potential is currently deficient (Tier 4).",
-    "Q2": "tert-Butyl hydroperoxide is not identified on any major \"Lists of Concern\" or \"Lists of Low Hazard.\"",
-    "Q3": "This chemical appears extensively in the scientific literature, with 23,000 references, and has a well-defined molecular structure. While it has a moderate number of toxicological records (25), it has not undergone the most rigorous hazard evaluations by EPA's IRIS or PPRTV programs, and data for endocrine disruption remains deficient."
+  "Q1": "This chemical exhibits significant, officially recognized hazards (Tier 1) for carcinogenicity, mutagenicity and reproductive effects, environmental impact, inhalation, oral, dermal and eye exposure, and organ/systemic toxicity. There is a data deficiency (Tier 4) for endocrine disruption hazards.",
+  "Q2": "This chemical does not appear on any lists of concern or lists of low hazard. Despite its absence from these lists, its hazard profile indicates numerous established dangers.",
+  "Q3": "Tert-Butyl hydroperoxide is extensively characterized in scientific literature, with 23,000 references and a specific molecular structure. It has a meaningful number of toxicity records and few data-deficient hazard classes, indicating a largely well-understood hazard profile, although it has not undergone formal IRIS or PPRTV assessments."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical presents known hazards (GHS Tier 1) for environmental, inhalation, oral, and organ/systemic effects, and expanded data (Tier 2) indicate dermal and eye hazards. However, data is deficient for carcinogenicity, mutagenicity, reproductive hazards, and endocrine disruption.",
-  "Q2": "This chemical is recognized by the EPA as an active pesticide ingredient, signifying its intended use as a pest control agent.",
-  "Q3": "With a well-defined structure, over 2,300 literature references, and 196 toxicological records, this chemical is extensively characterized in many areas. However, it lacks evaluation by IRIS or PPRTV, and several hazard classes remain data deficient."
+  "Q1": "This chemical has known, significant hazards (Tier 1) for environmental impact, inhalation, oral exposure, dermal and eye exposure, and organ and systemic effects, as classified by the Globally Harmonized System (GHS). However, its profile is data deficient (Tier 4) regarding carcinogenicity, mutagenicity, reproductive hazards, and endocrine disruption, meaning potential risks in these areas are currently unknown.",
+  "Q2": "Sulfuryl fluoride is listed as an active pesticide ingredient by the EPA, indicating its intended use for controlling pests.",
+  "Q3": "Sulfuryl fluoride is a well-defined small molecule with extensive scientific literature (2,354 references) and a significant number of aggregated toxicity records (196). Despite this, it lacks the most rigorous EPA toxicological evaluations (IRIS or PPRTV), and its hazard profile remains data deficient for carcinogenicity, mutagenicity, reproductive hazards, and endocrine disruption."
 }

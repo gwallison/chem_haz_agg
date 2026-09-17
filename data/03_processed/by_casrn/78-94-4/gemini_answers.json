@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits known, significant hazards (Tier 1) for environmental impact, inhalation, oral exposure, dermal/eye contact, and organ/systemic effects, based on official GHS classifications. It also shows potential carcinogenicity, mutagenicity, or reproductive toxicity (Tier 2), as indicated by scientific literature and other regulatory data, while endocrine disruption hazards appear to be low/moderate (Tier 3).",
-  "Q2": "This chemical does not appear on any specified lists of concern or low hazard.",
-  "Q3": "This chemical is very well characterized, with 14,000 literature references and a precisely defined molecular structure. It has been extensively studied for its toxicological effects, with 49 toxicity records, and no significant data gaps were identified in its hazard tier profile."
+  "Q1": "This chemical exhibits officially recognized, significant GHS (Tier 1) hazards for environmental, inhalation, oral, dermal/eye, and organ/systemic toxicity. Expanded assessment (Tier 2) indicates concerns for carcinogenicity, mutagenicity, and reproductive hazards. Endocrine disruption hazards are considered low (Tier 3) based on direct studies.",
+  "Q2": "This chemical does not appear on any of the specified \"Lists of Concern\" or \"Lists of Low Hazard\" analyzed for this assessment.",
+  "Q3": "Methyl vinyl ketone is a well-characterized chemical, with a high number of scientific literature references and a clearly defined molecular structure. While it has not undergone full IRIS or PPRTV evaluations, it has a substantial number of aggregated toxicity records, and none of its hazard classes are considered data deficient."
 }

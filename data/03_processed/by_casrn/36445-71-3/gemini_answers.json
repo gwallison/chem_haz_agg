@@ -1,5 +1,5 @@
 {
-  "Q1": "No specific hazard tier profile information was provided for this chemical.",
-  "Q2": "This chemical is not present on any identified lists of concern or low hazard. The absence from these lists, combined with a general lack of hazard data, suggests this may be due to a lack of study rather than confirmed safety.",
-  "Q3": "This chemical is poorly characterized, described as an 'Incompletely Defined' substance. There are a modest 75 literature references, which is below average for similar chemicals, and there are no records in the EPA ToxValDB, indicating very sparse toxicological data. It has not undergone rigorous evaluation by IRIS or received a PPRTV."
+  "Q1": "No specific hazard tier profile information is available for this chemical, suggesting a complete lack of hazard classification across all categories within the four-tiered system.",
+  "Q2": "This chemical does not appear on any Lists of Concern or Low Hazard. Given the absence of hazard tier information, its omission from these lists likely reflects a lack of comprehensive study rather than confirmed safety.",
+  "Q3": "This chemical is poorly characterized, as indicated by its classification as 'Incompletely Defined.' While it has 75 scientific literature references, it lacks rigorous toxicological evaluation, with no IRIS assessment, no PPRTV, and zero entries in the EPA ToxValDB, signifying sparse hazard data."
 }

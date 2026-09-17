@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical has known oral hazards (Tier 1) and potential inhalation, dermal, and eye hazards (Tier 2). However, data is deficient (Tier 4) for carcinogenicity/mutagenicity/reproductive hazards, environmental hazards, endocrine disruption, and organ/systemic hazards.",
-  "Q2": "The chemical appears on the SCIL Green Circle list, indicating it is generally considered of low concern.",
-  "Q3": "This chemical is not extensively characterized, with a relatively low number of scientific literature references (90) and no EPA IRIS or PPRTV evaluations. Its hazard profile is significantly incomplete, marked by zero toxicity value records and data deficiencies in most hazard classes."
+  "Q1": "This chemical has known dermal and eye hazards (Tier 1). It also shows potential inhalation and oral hazards based on an expanded perspective (Tier 2). However, there is insufficient data to assess carcinogenicity, mutagenicity, reproductive hazards, environmental hazards, endocrine disruption, and organ/systemic hazards (Tier 4).",
+  "Q2": "Potassium carbonate sesquihydrate appears on the SCIL Green Circle list, indicating it is considered of low concern. It is not found on any lists of concern.",
+  "Q3": "With 90 literature references, this chemical has a moderate level of study. However, it lacks comprehensive evaluations by programs like IRIS or PPRTV, and there are no toxicity value records. A significant portion of its hazard profile, including carcinogenicity, environmental, endocrine, and organ hazards, remains data deficient."
 }

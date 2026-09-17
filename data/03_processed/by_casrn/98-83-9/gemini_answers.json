@@ -1,5 +1,5 @@
 {
-  "Q1": "Alpha-Methylstyrene exhibits known hazards (Tier 1) across multiple categories, including Carcinogenicity, Mutagenicity, and Reproductive (CMR), environmental, inhalation, oral, dermal/eye, and organ/systemic hazards. Its endocrine disruption potential, however, remains data deficient (Tier 4).",
-  "Q2": "Alpha-Methylstyrene is listed on significant lists of concern, including California's Proposition 65 for potential reproductive harm and as a Group 2B (possibly carcinogenic to humans) chemical by the International Agency for Research on Cancer (IARC).",
-  "Q3": "This chemical is well-characterized, evidenced by over 21,000 literature references and a well-defined molecular structure. While it lacks comprehensive IRIS or PPRTV evaluations, it has been studied across 34 programs in the EPA ToxValDB, though its endocrine disruption profile has a data gap."
+  "Q1": "This chemical has known hazards (Tier 1) for Carcinogenicity, Mutagenicity, or Reproductive Toxicity; environmental impacts; inhalation; oral; dermal and eye exposure; and organ or systemic toxicity. Endocrine disruption hazards are currently data deficient (Tier 4).",
+  "Q2": "Alpha-Methylstyrene appears on California's Proposition 65 list as a chemical known to cause cancer, birth defects, or reproductive harm. It is also classified by IARC as possibly carcinogenic to humans (Group 2B).",
+  "Q3": "This chemical is well-characterized, with over 21,000 literature references and a defined molecular structure. While it hasn't undergone the most rigorous EPA assessments like IRIS or PPRTV, it has 34 toxicity records in the ToxValDB, indicating a moderate level of toxicological study."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical exhibits significant known hazards (Tier 1) for carcinogenicity, mutagenicity, reproductive effects (CMR), environmental toxicity, and acute toxicity via oral, inhalation, and organ/systemic routes. An expanded perspective (Tier 2) also identifies potential endocrine disruption and dermal/eye hazards.",
-  "Q2": "Fenpropathrin is listed by the EPA as a pesticide active ingredient, signifying its intentional use for pest control. It is not identified on any lists of low hazard.",
-  "Q3": "Fenpropathrin is very well characterized, supported by over 4,700 scientific literature references, a well-defined molecular structure, and a high number of toxicology records. Its hazard profile has been rigorously evaluated by the EPA's Integrated Risk Information System (IRIS)."
+  "Q1": "This chemical presents known, significant hazards across multiple categories, including carcinogenicity, mutagenicity, reproductive toxicity (CMR), environmental toxicity (ENV), inhalation (IHL), oral (ORL), dermal and eye (SKN), and organ and systemic (OGN) hazards, all rated at Tier 1. It also shows expanded perspective hazards for endocrine disruption (EDC) at Tier 2.",
+  "Q2": "Fenpropathrin is classified as a 'Pesticide Active Ingredient' by the EPA, indicating it is an active chemical designed to control pests. This designation places it on lists of concern due to its intended biological activity.",
+  "Q3": "This chemical is very well characterized, with a large body of scientific literature (4,799 references) and a precisely defined molecular structure. Its hazards have been rigorously assessed by the EPA's Integrated Risk Information System (IRIS), and it boasts a high number of toxicological records (195) in the EPA's ToxValDB."
 }

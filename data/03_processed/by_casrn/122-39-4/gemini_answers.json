@@ -1,5 +1,5 @@
 {
-  "Q1": "Diphenylamine has known (GHS-recognized) significant hazards across multiple categories, including carcinogenicity, mutagenicity, reproductive hazards (CMR), environmental hazards, inhalation, oral, dermal/eye, and organ/systemic hazards. For endocrine disruption, studies indicate a demonstrated low to moderate hazard profile.",
-  "Q2": "Diphenylamine is recognized by the EPA as an active ingredient in pesticides, signifying its purpose in pest control. There are no associated lists that classify this chemical as having low hazard.",
-  "Q3": "Diphenylamine is exceptionally well-characterized, with extensive scientific literature (27,000 references) and a comprehensive toxicological profile. It has undergone rigorous evaluation by the EPA's IRIS and PPRTV programs, and has a substantial number of toxicity value records, indicating thorough study."
+  "Q1": "Diphenylamine has several known hazards (Tier 1), including carcinogenicity, mutagenicity, and reproductive hazards; environmental toxicity; inhalation toxicity; oral toxicity; dermal and eye hazards; and organ/systemic hazards. Its endocrine disruption hazards are considered low to moderate (Tier 3).",
+  "Q2": "This chemical is recognized by the EPA as an active ingredient in pesticides, indicating its deliberate use for pest control.",
+  "Q3": "Diphenylamine is well-characterized, evidenced by over 27,000 scientific literature references and a high volume of toxicity data. It has undergone rigorous evaluation by the EPA, including a formal assessment by the Integrated Risk Information System (IRIS) and the assignment of Provisional Peer-Reviewed Toxicity Values (PPRTVs)."
 }

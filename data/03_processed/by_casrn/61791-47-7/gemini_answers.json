@@ -1,5 +1,5 @@
 {
-    "Q1": "This chemical exhibits potential environmental, dermal, and eye hazards based on scientific literature and predictive models (Tier 2). However, its hazard profile for carcinogenicity, mutagenicity, reproductive, endocrine disruption, inhalation, oral, and organ/systemic hazards is currently data deficient (Tier 4).",
-    "Q2": "This chemical is not identified on any lists of concern. It is, however, recognized on the SCIL Green Circle list, indicating it is generally considered of low concern based on available experimental and modeled data.",
-    "Q3": "This chemical is poorly characterized, possessing an \"Unspecified\" molecular formula and classified as a \"Generic Registration\" substance, which indicates an ill-defined structure. It has no literature references or toxicity records, reflecting a profound lack of study and resulting in numerous data-deficient hazard classifications."
+  "Q1": "This chemical shows an expanded hazard perspective for environmental and dermal/eye effects (Tier 2). However, data for carcinogenicity, mutagenicity, reproductive, endocrine disruption, inhalation, oral, and organ/systemic hazards are deficient (Tier 4).",
+  "Q2": "This chemical is not on any lists of concern. It is included on the SCIL Green Circle list, indicating it is generally considered of low concern based on experimental and modeled data.",
+  "Q3": "This chemical is poorly characterized, with an 'Unspecified' molecular formula and substance class as 'Generic Registration' and 'Manual Registration'. There are no literature references, no EPA IRIS or PPRTV assessments, and no toxicity value records, reflecting a significant lack of study for this substance."
 }

@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical is largely data deficient across most hazard classes, including carcinogenicity, mutagenicity, reproductive hazards (CMR), environmental (ENV), inhalation (IHL), oral (ORL), dermal/eye (SKN), and organ/systemic hazards (OGN). However, it shows a demonstrated low/moderate hazard for endocrine disruption (EDC).",
-  "Q2": "This chemical is identified on the EPA PFAS 2024 list of concern, indicating it falls under the structural definition of a per- and polyfluoroalkyl substance. It does not appear on any lists of low hazard.",
-  "Q3": "This chemical is poorly characterized, with only 14 literature references and no records in the EPA ToxValDB, indicating a severe lack of toxicological study. It has not been formally evaluated by EPA IRIS or PPRTV, and most of its hazard classes are classified as data deficient."
+    "Q1": "This chemical's hazard profile is largely data deficient, with most hazard classes (Carcinogenicity, Mutagenicity, Reproductive, Environmental, Inhalation, Oral, Dermal/Eye, and Organ Systemic) lacking sufficient information for confident assessment (Tier 4). It shows a demonstrated low to moderate hazard for endocrine disruption (Tier 3).",
+    "Q2": "This chemical appears on the EPA PFAS 2024 list, indicating it is identified as a per- and polyfluoroalkyl substance of regulatory concern. There are no lists identifying it as a low-hazard chemical.",
+    "Q3": "This chemical is poorly characterized, with only 14 scientific references and no formal evaluations by key EPA programs like IRIS or PPRTV, nor any records in the ToxValDB. The prevalence of Tier 4 (data deficient) classifications further underscores the lack of comprehensive hazard data."
 }

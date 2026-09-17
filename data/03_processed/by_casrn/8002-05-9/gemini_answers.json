@@ -1,5 +1,5 @@
 {
-  "Q1": "This chemical has known GHS-recognized hazards for carcinogenicity, mutagenicity, and reproductive toxicity, inhalation, and oral exposure. Expanded data indicate additional concerns for environmental, endocrine disruption, and dermal/eye hazards. Data on organ and systemic hazards are currently deficient.",
-  "Q2": "This chemical is listed on the TEDX list as a potential endocrine disruptor. The absence of any low hazard classifications suggests it is generally considered a chemical of concern.",
-  "Q3": "Structurally, \"Petroleum\" is poorly characterized as an unspecified, manually registered concept. Despite this, it has a moderate number of scientific references and a relatively high count of toxicity records, indicating some toxicological study, though it lacks rigorous evaluations from EPA IRIS or PPRTV, and one hazard class (organ and systemic) remains data deficient."
+  "Q1": "This chemical presents known carcinogenicity, mutagenicity, and reproductive hazards (Tier 1). An expanded perspective indicates potential acute and chronic environmental, endocrine disruption, inhalation, oral, dermal and eye, and organ and systemic hazards (Tier 2 for all).",
+  "Q2": "This chemical appears on the TEDX list, identifying it as a potential endocrine disruptor.",
+  "Q3": "While having a moderate number of literature references (261) and a high number of aggregated toxicity records (108), this chemical is not well-characterized as a single substance due to its 'Unspecified' molecular formula and 'Manual Registration; Registered Concept' classification. It has not undergone formal IRIS or PPRTV evaluations."
 }
