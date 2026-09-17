@@ -342,7 +342,7 @@ hide:
 """
         content += getProlog()
 
-        content += '#### Looking for a different chemical?  [To Chemical Index](../index.md){ .md-button .md-button--primary } {: style="text-align: right" } \n\n'
+        content += '#### Looking for a different chemical?  [To Chemical Index](../index.md#interactive-catalog){ .md-button .md-button--primary } {: style="text-align: right" } \n\n'
         content += separator
 
         # Start building markdown content

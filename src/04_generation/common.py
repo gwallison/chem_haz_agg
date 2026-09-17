@@ -30,7 +30,7 @@ def getMoleculeImg(cas,size=120,#use_remote=False,link_up_level=0,
     ct_path = os.path.join(config.PROCESSED_CAS_DIR, cas, config.MOLECULE_IMAGE_FILENAME)
     if os.path.exists(ct_path) and os.path.getsize(ct_path) > 0:
         img_url = config.MOLECULE_IMAGE_SITE_URL.format(cas_num=cas)
-        return f"""<center><img src="{img_url}" alt="{alttext}" onerror="this.onerror=null; this.remove();" width="{size}"></center>"""
+        return f"""<center><img src="{img_url}" alt="{alttext}" onerror="this.onerror=null; this.remove();" width="{size}"></center><div style="text-align: right; font-size: 0.75em; color: #888;">Image credit: EPA</div>"""
     return unavail_text
 
 def getFingerprintImg(cas,size=140,alt=None):
