@@ -53,6 +53,7 @@ nav:
   - 'Data Sources Guide': 'sources_reference.md'
   - 'GHS Hazard Rules': 'ghs_reference.md'
   - 'FAQ': 'faq.md'
+  - 'Disclaimer': 'disclaimer.md'
 
 extra:
   analytics:

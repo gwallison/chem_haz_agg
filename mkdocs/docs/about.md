@@ -59,3 +59,9 @@ We compile and synthesize data from authoritative environmental and regulatory b
 *   **OECD Reference Pages**: Hazard assessments of high-production volume chemicals.
 *   **FDA GRAS (Generally Recognized as Safe)**: Assessments of substances added directly to human food.
 *   **EHP Compounds of Concern**: Lists published by the Environmental Health Project.
+
+---
+
+## Disclaimer
+
+This site aggregates third-party data and includes AI-generated summary text. See our [Disclaimer](disclaimer.md) page for important information on data accuracy, AI-generated content, and the limits of this tool.

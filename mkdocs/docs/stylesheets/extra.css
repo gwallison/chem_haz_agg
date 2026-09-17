@@ -270,16 +270,18 @@ iframe {
   vertical-align: middle;
   margin-top: -3px; /* Align with text baseline */
 }
+/* Matched to TIER_COLOR_MAP in src/04_generation/make_graphics.py so these
+   inline icons agree with the colors used in each chemical's tier SVG. */
 .tier-square.tier-1 {
-  background-color: var(--fta-rust);
+  background-color: #ff0000; /* red */
 }
 .tier-square.tier-2 {
-  background-color: var(--fta-orange);
+  background-color: #ffc300; /* yellowish orange */
 }
 .tier-square.tier-3 {
-  background-color: var(--fta-blue);
+  background-color: #1e90ff; /* dodgerblue */
 }
 .tier-square.tier-4 {
-  background-color: #8c9ba5; /* Custom slate grey to match Tier 4 in graphic and dashboard */
+  background-color: #a9a9a9; /* darkgray */
   border: 1px solid rgba(0, 0, 0, 0.15); /* Border to ensure visibility on light backgrounds */
 }
