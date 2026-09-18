@@ -37,26 +37,33 @@ def getProlog():
 
 # --- Helper functions for markdown generation ---
 
+# Same tier-square spans used in the Evidence for Tier levels section (see
+# .tier-square.tier-N in extra.css), so these Sources-section icons stay
+# color-matched to the SVG tier graphics instead of using fixed-color emoji.
+_TIER1_ICON = "<span class='tier-square tier-1'></span>"
+_TIER2_ICON = "<span class='tier-square tier-2'></span>"
+_TIER3_ICON = "<span class='tier-square tier-3'></span>"
+
 def _add_GHS_icon(hcode):
     # take the first match
     for cl in config.HAZARD_MAP.keys():
         for lv in ['1','2']:
             if hcode in config.HAZARD_MAP[cl][lv]:
                 if lv == '1':
-                    return f" {':red_square:'} ({cl}) "
-                return f" {':orange_square:'} ({cl}) "
+                    return f" {_TIER1_ICON} ({cl}) "
+                return f" {_TIER2_ICON} ({cl}) "
     return ""
 
 def _add_ECHA_indus_icon(hcode):
-    # only return orange square
+    # only return tier-2 icon
     for cl in config.HAZARD_MAP.keys():
         for lv in ['1','2']:
             if hcode in config.HAZARD_MAP[cl][lv]:
-                return f" {':orange_square:'} ({cl}) "
+                return f" {_TIER2_ICON} ({cl}) "
     return ""
 
-def _add_ci_icon(civar,icon=':orange_square:'):
-    # only return orange square
+def _add_ci_icon(civar,icon=_TIER2_ICON):
+    # only return tier-2 icon
     for cl in config.CHEMINFO_CATEGORY_MAP.keys():
        if civar in config.CHEMINFO_CATEGORY_MAP[cl]:
                 return f" {icon} ({cl}) "
@@ -178,7 +185,7 @@ def _get_other_indicators_text(t,cas,ghs_dict,cidf):
                 content += '    === "ChemInformatics"\n'
                 out = out.sort_values('cilevel')
                 for j,jrow in out.iterrows():
-                    content += f'        * {_add_ci_icon(jrow.civar,icon=":orange_square:")}{jrow.civar}: {jrow.cilevel}\n'
+                    content += f'        * {_add_ci_icon(jrow.civar,icon=_TIER2_ICON)}{jrow.civar}: {jrow.cilevel}\n'
     if content != '':
         return  '??? "Expand for details"\n\n' + content 
     return '<center> <b>No data</b> </center> \n\n'
@@ -197,7 +204,7 @@ def _get_tier_3_text(t,cas,cidf):
                 content += '    === "ChemInformatics"\n'
                 out = out.sort_values('cilevel')
                 for j,jrow in out.iterrows():
-                    content += f'        * {jrow.civar}{_add_ci_icon(jrow.civar,icon=':blue_square:')}: {jrow.cilevel}\n'
+                    content += f'        * {jrow.civar}{_add_ci_icon(jrow.civar,icon=_TIER3_ICON)}: {jrow.cilevel}\n'
     if content != '':
         return  '??? "Expand for details"\n\n' + content 
     return '<center> <b>No data</b> </center> \n\n'
