@@ -12,6 +12,7 @@ import pandas as pd
 from pathlib import Path
 import time
 import os
+import re
 import sys
 import datetime
 
@@ -33,11 +34,11 @@ filemod = datetime.datetime.fromtimestamp(modtime)
 # names from the Excel file to a sub-dictionary that translates category
 # strings into the corresponding GHS H-codes.
 GHS_CATEGORY_TO_H_CODE_MAPPING = {
-    'Acute toxicity （Oral）': {'Category 1': 'H300', 'Category 2': 'H300', 'Category 3': 'H301', 'Category 4': 'H302', 'Category 5': 'H303'},
-    'Acute toxicity （Dermal）': {'Category 1': 'H310', 'Category 2': 'H310', 'Category 3': 'H311', 'Category 4': 'H312', 'Category 5': 'H313'},
-    'Acute toxicity （Inhalation: Gases）': {'Category 1': 'H330', 'Category 2': 'H330', 'Category 3': 'H331', 'Category 4': 'H332', 'Category 5': 'H333'},
-    'Acute toxicity （Inhalation: Vapours）': {'Category 1': 'H330', 'Category 2': 'H330', 'Category 3': 'H331', 'Category 4': 'H332', 'Category 5': 'H333'},
-    'Acute toxicity （Inhalation: Dusts and mists）': {'Category 1': 'H330', 'Category 2': 'H330', 'Category 3': 'H331', 'Category 4': 'H332', 'Category 5': 'H333'},
+    'Acute toxicity (Oral)': {'Category 1': 'H300', 'Category 2': 'H300', 'Category 3': 'H301', 'Category 4': 'H302', 'Category 5': 'H303'},
+    'Acute toxicity (Dermal)': {'Category 1': 'H310', 'Category 2': 'H310', 'Category 3': 'H311', 'Category 4': 'H312', 'Category 5': 'H313'},
+    'Acute toxicity (Inhalation: Gases)': {'Category 1': 'H330', 'Category 2': 'H330', 'Category 3': 'H331', 'Category 4': 'H332', 'Category 5': 'H333'},
+    'Acute toxicity (Inhalation: Vapours)': {'Category 1': 'H330', 'Category 2': 'H330', 'Category 3': 'H331', 'Category 4': 'H332', 'Category 5': 'H333'},
+    'Acute toxicity (Inhalation: Dusts and mists)': {'Category 1': 'H330', 'Category 2': 'H330', 'Category 3': 'H331', 'Category 4': 'H332', 'Category 5': 'H333'},
     'Skin corrosion/irritation': {'Category 1': 'H314', 'Category 1A': 'H314', 'Category 1B': 'H314', 'Category 1C': 'H314', 'Category 2': 'H315', 'Category 3': 'H316'},
     'Serious eye damage/eye irritation': {'Category 1': 'H318', 'Category 2': 'H319', 'Category 2A': 'H319', 'Category 2B': 'H320'},
     'Respiratory sensitization': {'Category 1': 'H334', 'Category 1A': 'H334', 'Category 1B': 'H334'},
@@ -45,13 +46,45 @@ GHS_CATEGORY_TO_H_CODE_MAPPING = {
     'Germ cell mutagenicity': {'Category 1': 'H340', 'Category 1A': 'H340', 'Category 1B': 'H340', 'Category 2': 'H341'},
     'Carcinogenicity': {'Category 1': 'H350', 'Category 1A': 'H350', 'Category 1B': 'H350', 'Category 2': 'H351'},
     'Reproductive toxicity': {'Category 1': 'H360', 'Category 1A': 'H360', 'Category 1B': 'H360', 'Category 2': 'H361', 'Effects on or via lactation': 'H362'},
-    'Specific target organ toxicity - Single exposure': {'Category 1': 'H370', 'Category 2': 'H371', 'Category 3': 'H335'}, # H335 is for Respiratory Tract Irritation, a common Cat 3 endpoint.
+    'Specific target organ toxicity - Single exposure': {'Category 1': 'H370', 'Category 2': 'H371', }, # Category 3 is handled by STOT_SE_CATEGORY_3_EFFECTS
     'Specific target organ toxicity - Repeated exposure': {'Category 1': 'H372', 'Category 2': 'H373'},
     'Aspiration hazard': {'Category 1': 'H304'},
-    'Hazardous to the aquatic environment （Acute）': {'Category 1': 'H400', 'Category 2': 'H401', 'Category 3': 'H402'},
-    'Hazardous to the aquatic environment （Long-term）': {'Category 1': 'H410', 'Category 2': 'H411', 'Category 3': 'H412', 'Category 4': 'H413'},
+    'Hazardous to the aquatic environment Short term (Acute)': {'Category 1': 'H400', 'Category 2': 'H401', 'Category 3': 'H402'},
+    'Hazardous to the aquatic environment Long term (Chronic)': {'Category 1': 'H410', 'Category 2': 'H411', 'Category 3': 'H412', 'Category 4': 'H413'},
     'Hazardous to the ozone layer': {'Category 1': 'H420'},
 }
+
+STOT_SE_COLUMN = 'Specific target organ toxicity - Single exposure'
+# Category 3 has two effects, each with its own code; a chemical can have both.
+STOT_SE_CATEGORY_3_EFFECTS = {
+    'respiratory tract irritation': 'H335',
+    'narcotic effects': 'H336',
+}
+
+def translate_cell_to_h_codes(column_name, value, category_map):
+    """
+    Translates one cell into a set of H-codes. Cells can carry qualifiers and
+    several categories, e.g. 'Category 1 (nervous system), Category 2 (liver)'
+    or 'Category 1B, Additional category: Effects on or via lactation'.
+    """
+    h_codes = set()
+
+    # The effects named in parentheses decide the Category 3 codes.
+    if column_name == STOT_SE_COLUMN:
+        for details in re.findall(r'Category 3\s*\(([^)]*)\)', value):
+            for effect, code in STOT_SE_CATEGORY_3_EFFECTS.items():
+                if effect in details.lower():
+                    h_codes.add(code)
+
+    for category in re.findall(r'Category \d[ABC]?', value):
+        if category in category_map:
+            h_codes.add(category_map[category])
+
+    lactation = 'Effects on or via lactation'
+    if lactation in category_map and lactation in value:
+        h_codes.add(category_map[lactation])
+
+    return h_codes
 
 def translate_row_to_h_codes(row, hazard_columns_map):
     """
@@ -59,12 +92,8 @@ def translate_row_to_h_codes(row, hazard_columns_map):
     """
     h_codes = set()
     for column_name, category_map in hazard_columns_map.items():
-        if column_name in row.index:
-            category_value = str(row[column_name]).strip()
-            # Look up the H-code if the category value is in our map
-            if category_value in category_map:
-                h_codes.add(category_map[category_value])
-    return sorted(list(h_codes))
+        h_codes |= translate_cell_to_h_codes(column_name, str(row[column_name]), category_map)
+    return sorted(h_codes)
 
 def process_japan_data():
     """
@@ -80,9 +109,21 @@ def process_japan_data():
     df = pd.read_excel(config.JAPAN_INPUT_XLSX)
 
     # 1. Clean up CASRN and filter out records without one.
-    df.rename(columns={'CAS RN': 'CASRN'}, inplace=True)
+    # NITE has used both 'CAS RN' and 'CAS' for this column in different releases.
+    df.rename(columns={'CAS RN': 'CASRN', 'CAS': 'CASRN'}, inplace=True)
+    # Some releases use full-width parentheses in the column names.
+    df.columns = [str(c).replace('（', '(').replace('）', ')') for c in df.columns]
+    # Fail loudly on a renamed column rather than silently losing its hazards.
+    missing = [c for c in ['CASRN', *GHS_CATEGORY_TO_H_CODE_MAPPING] if c not in df.columns]
+    if missing:
+        raise KeyError(f"Columns missing from the NITE file: {missing}")
     df.dropna(subset=['CASRN'], inplace=True)
-    df['CASRN'] = df['CASRN'].astype(str).str.strip()
+    # Some rows list several CASRNs in one cell ('141-90-2, 80275-68-9'). Give
+    # each its own row; the grouping below merges any that also appear elsewhere.
+    df['CASRN'] = df['CASRN'].astype(str).str.split(',')
+    df = df.explode('CASRN', ignore_index=True)
+    df['CASRN'] = df['CASRN'].str.strip()
+    df = df[df['CASRN'] != '']
 
     # 2. Translate the category columns into a list of H-codes for each individual row.
     print("Translating GHS categories to H-codes...")
