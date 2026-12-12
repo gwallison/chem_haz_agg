@@ -311,6 +311,28 @@ STEPS = [
         dependencies=["fetch-echa1"],
     ),
     Step(
+        id="run-echa-search",
+        name="ECHA 3a — Substance Search",
+        category="HUMAN-LOOP",
+        stage="Automated Collection",
+        description=(
+            "Search ECHA for every master-list CASRN that has no saved search result. "
+            "Run this before ECHA 3, or new CASRNs are left out of all later ECHA steps."
+        ),
+        instructions=(
+            "Run from the project root in your own terminal (it waits for keyboard input):\n\n"
+            "```\n"
+            f"{SCRAPE_PYTHON} src\\01_collection\\ECHA_substance_scraper_1.py\n"
+            "```\n\n"
+            "1. Chrome opens. Handle any cookie banner, then press Enter in the terminal.\n"
+            "2. Don't download other CSV files while it runs: it takes any new CSV in your "
+            "Downloads folder as its search result.\n"
+            "3. Click **Done** when it finishes, then run ECHA 3.\n\n"
+            "If ECHA 3 reports timed-out searches, run the command again with "
+            "`--retry-timeouts`, then re-run ECHA 3."
+        ),
+    ),
+    Step(
         id="run-echa3",
         name="ECHA 3 — Substance Links",
         category="AUTO",
@@ -319,6 +341,7 @@ STEPS = [
         cmd=["python", "src/01_collection/ECHA_substance_links_consolidator.py"],
         use_scrape_env=True,
         extra_env={"PYTHONUTF8": "1"},
+        dependencies=["run-echa-search"],
     ),
     Step(
         id="run-echa5",
