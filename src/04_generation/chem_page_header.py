@@ -124,6 +124,19 @@ def getTierImg_with_tooltips(cas, tooltip_data):
 
     return outtxt
 
+def _component_line(infosrv, comp):
+    """
+    One entry in the "Components of" list. A component that has its own page
+    (i.e. has a tier graphic) gets a small version of the graphic and links.
+    """
+    compname = infosrv.get_epa_pref_name(comp)
+    label = f':id: CASRN: {comp} ; :octicons-beaker-16:  {compname}'
+    if not os.path.exists(os.path.join(imgdir, f'{comp}.svg')):
+        return f'      * {label}\n'
+    graphic = (f'![Hazard tier graphic for {comp}](../images/{comp}.svg)'
+               '{ width="120" style="vertical-align: middle; margin-right: 8px;" }')
+    return f'      * [{graphic}]({comp}.md) [{label}]({comp}.md)\n'
+
 def _chem_def_text(infosrv,name,cas,class1,class2,img,
                    subs_class,oecd_grps,complst):
     opttext = f"    * :file_folder: [E&H Chemical Class](https://open-ff.org/fracfocus-chemical-classification-index/) L1: __{class1}__ ; L2: __{class2}__\n"
@@ -136,9 +149,8 @@ def _chem_def_text(infosrv,name,cas,class1,class2,img,
         oecdtext += f'    * :file_folder: [OECD group](https://hpvchemicals.oecd.org/ui/ChemGroup.aspx): __{grp}__\n'
         
     comptxt = ''
-    for comp in complst:
-        compname = infosrv.get_epa_pref_name(comp)
-        comptxt += f'      * :id: CASRN: {comp} ; :octicons-beaker-16:  {compname}\n'
+    for comp in dict.fromkeys(complst):  # drop repeats, keep order
+        comptxt += _component_line(infosrv, comp)
     if len(comptxt)>0:
         comptxt = f'    <div style="margin-top: 15px; border-top: 1px solid rgba(2, 135, 212, 0.1); padding-top: 15px;" markdown="1">\n\n    ### Components of {cas}\n\n'+comptxt+'\n    </div>'
         
