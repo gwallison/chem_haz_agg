@@ -4,6 +4,7 @@ import os
 
 PROJECT_ROOT = str(Path(__file__).parent.parent)
 SCRAPE_PYTHON = r"C:\Users\Gary\anaconda3\envs\scrape\python.exe"
+OPENFF_PYTHON = r"C:\Users\Gary\anaconda3\envs\openFF\python.exe"
 
 
 @dataclass
@@ -113,11 +114,24 @@ STEPS = [
             "Run `src/01_collection/SciFinder_extractor.py` functions in order:\n"
             "1. `update_from_master_list()` — requires OSU proxy login\n"
             "2. `check_all_for_download_errors()`\n"
-            "3. `verify_all_components_are_local()` — may surface new CASRNs; "
-            "if so, add to master list and re-run steps 1–3\n"
-            "4. `make_full_SciFinder_output_set()` (optional)\n\n"
+            "3. `make_full_SciFinder_output_set()` (optional)\n\n"
+            "Then run **SciFinder — Add Missing Components**. If it adds CASRNs, "
+            "repeat from step 1.\n\n"
             "Requires 2 login pauses: OSU proxy + CAS."
         ),
+    ),
+    Step(
+        id="run-components",
+        name="SciFinder — Add Missing Components",
+        category="AUTO",
+        stage="Manual Fetches",
+        description=(
+            "Add to the master list any SciFinder component that isn't on it. "
+            "Shows as failed if it added any: run the SciFinder step for them "
+            "(update_from_master_list), then click Retry. Repeat until it succeeds."
+        ),
+        cmd=["python", "master_list_manager.py", "add-components"],
+        dependencies=["scifinder"],
     ),
     Step(
         id="fetch-tsca",
@@ -142,6 +156,7 @@ STEPS = [
         stage="Manual Fetches",
         description="Download CASRN→DTXSID mapping from CompTox batch search.",
         url="https://comptox.epa.gov/dashboard/batch-search",
+        dependencies=["run-components"],
         instructions=(
             "1. Open `data/01_raw/temp_casrn_list.csv` and copy the CASRN column.\n"
             "2. Paste into 'ENTER Identifiers to Search' on the CompTox batch search page.\n"
@@ -155,6 +170,7 @@ STEPS = [
         stage="Manual Fetches",
         description="Collect hazard and GHS data from EPA ChemInformatics (~7 passes of 500 CASRNs).",
         url="https://hcd.rtpnc.epa.gov/#/",
+        dependencies=["run-components"],
         instructions=(
             "**Full refresh:** Move existing `data/01_raw/ChemInfo_ref_files/` contents "
             "to its `old/` subdirectory first.\n\n"
@@ -177,6 +193,7 @@ STEPS = [
         category="MANUAL-FETCH",
         stage="Manual Fetches",
         description="Export list membership data from CompTox batch search.",
+        dependencies=["run-components"],
         url="https://comptox.epa.gov/dashboard/batch-search",
         instructions=(
             "1. Paste `temp_casrn_list.csv` contents into CompTox batch search "
@@ -564,7 +581,8 @@ STEPS = [
         category="AUTO",
         stage="Generation",
         description="Build the final static site with MkDocs.",
-        cmd=["mkdocs", "build"],
+        # MkDocs is installed only in openFF, whichever env the app was started from.
+        cmd=[OPENFF_PYTHON, "-m", "mkdocs", "build"],
         cwd="mkdocs",
         dependencies=["run-build-site"],
     ),

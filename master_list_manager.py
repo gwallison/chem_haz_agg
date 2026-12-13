@@ -5,6 +5,7 @@ import os
 import re
 import shutil
 import argparse
+import sys
 import numpy as np
 import config
 
@@ -34,12 +35,19 @@ def save_master_df(df):
     """Backs up the current master file, then writes the updated version."""
     _backup_master_file()
     df.to_parquet(MASTER_FILE_FN, index=False, engine='pyarrow')
-    df.to_csv(config.TEMP_CASRN_CSV)
+    _write_temp_csv(df)
+
+def _write_temp_csv(df):
+    try:
+        df.to_csv(config.TEMP_CASRN_CSV)
+    except PermissionError as e:
+        raise PermissionError(
+            f"Could not write {config.TEMP_CASRN_CSV} -- close it in any spreadsheet "
+            "program and run again. (The master list itself is saved.)") from e
 
 def save_temp_csv():
     """  used to make a copy of the master that is easy to copy and paste from"""
-    df = get_master_df()
-    df.to_csv(config.TEMP_CASRN_CSV)
+    _write_temp_csv(get_master_df())
 
 
 def _normalize_casrn(raw) -> str | None:
@@ -291,6 +299,57 @@ def add_from_build_nb(file_path: str | Path = config.OPENFF_BUILD_NEW_CAS) -> in
     """
     return add_casrns_from_file(file_path, 'FracFocus', 'CASNumber')
 
+def _read_logged_casrns(path) -> set:
+    """CASRNs recorded in the quarantine or removal log, if that log exists."""
+    if not os.path.exists(path):
+        return set()
+    return {_normalize_casrn(c) for c in pd.read_csv(path, usecols=['CASRN'])['CASRN']}
+
+
+def add_missing_components() -> int:
+    """
+    Adds to the master list every SciFinder component of a master-list
+    chemical that isn't on it yet.
+
+    A newly added component may have components of its own, which are only
+    known once SciFinder has been run for it, so repeat (SciFinder, then
+    this) until nothing is added. CASRNs that are ignored, quarantined or
+    were deliberately removed are left out.
+
+    Returns the number of CASRNs added.
+    """
+    scifi = pd.read_parquet(config.SCIFINDER_OUTPUT_PATH)
+    master = {_normalize_casrn(c) for c in get_master_df()['CASRN']}
+
+    components = set()
+    for _, row in scifi.iterrows():
+        if _normalize_casrn(row.CASRN) in master:
+            components.update(_normalize_casrn(c) for c in [*row.comp1, *row.comp2])
+    components.discard(None)
+
+    excluded = (set(config.CAS_TO_IGNORE)
+                | _read_logged_casrns(config.QUARANTINE_CASRN_CSV)
+                | _read_logged_casrns(config.REMOVED_CASRN_LOG))
+    missing = sorted(components - master - excluded)
+    print(f'Components of master-list chemicals: {len(components):,}; '
+          f'not on the master list: {len(missing):,}')
+    skipped = sorted((components - master) & excluded)
+    if skipped:
+        print(f'Left out (ignored, quarantined or removed earlier): {skipped}')
+
+    added = add_casrns(missing, 'SciFinder_component') if missing else 0
+    # Refresh even when nothing was added, in case an earlier write failed.
+    save_temp_csv()
+
+    have_record = {_normalize_casrn(c) for c in scifi.CASRN}
+    master = {_normalize_casrn(c) for c in get_master_df()['CASRN']}
+    unchecked = sorted((components & master) - have_record)
+    if unchecked:
+        print(f'\n{len(unchecked)} components have no SciFinder record yet, so their own '
+              f'components are unchecked:\n  {", ".join(unchecked)}')
+    return added
+
+
 def update_DTXSID():
     """
     Run this after fetching COMPTOX CASRN:DTXSID file.
@@ -409,6 +468,9 @@ def main():
     p_rm.add_argument('--column', default='CASRN', help="Column name if --file is .csv/.parquet (default: 'CASRN').")
     p_rm.add_argument('--reason', required=True, help='Why these are being removed (logged to the removal log).')
 
+    sub.add_parser('add-components',
+                   help='Add SciFinder components that are missing from the master list. '
+                        'Exits with code 1 if any were added.')
     sub.add_parser('summary', help='Print master list summary stats.')
     sub.add_parser('update-dtxsid',
                     help='Merge in DTXSIDs from the most recent CompTox batch-search CSV in data/01_raw.')
@@ -436,6 +498,12 @@ def main():
         if not casrns:
             parser.error("Provide CASRNs to remove via --casrns and/or --file.")
         remove_casrns(casrns, reason=args.reason)
+    elif args.command == 'add-components':
+        if add_missing_components():
+            print('\nACTION NEEDED: run the SciFinder step for the new CASRNs '
+                  '(update_from_master_list), then run this step again.')
+            sys.exit(1)  # keeps the pipeline step from being marked done
+        print('\nNo new components to add.')
     elif args.command == 'summary':
         print_summary()
     elif args.command == 'update-dtxsid':

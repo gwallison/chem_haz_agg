@@ -649,7 +649,7 @@ def get_row_components(row):
 def fetch_list_of_all_components():
     scifi_sum = pd.read_parquet(config.SCIFINDER_OUTPUT_PATH)
     bigset = set()
-    for i,row in scifi_sum[:50].iterrows():
+    for i,row in scifi_sum.iterrows():
         comps = get_row_components(row)
         for item in comps:
             bigset.add(item)
@@ -666,7 +666,9 @@ def verify_all_components_are_local():
         if not cas in allcas:
             missing.append(cas)
     if len(missing)>0:
-        print(f'Some components {len(missing)} are missing. Add missing to master_cas_list.')
+        print(f'{len(missing)} components have no local SciFinder file. '
+              'Run "python master_list_manager.py add-components" to add any '
+              'missing from the master list, then update_from_master_list().')
     else:
         print('All components in Scifinder df are local')
     return missing
